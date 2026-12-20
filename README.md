@@ -5857,91 +5857,9 @@ It said: SCRATCH. JACKDAW, SNAIL, RIVER PATH. REPAIRED WITH WEIR STONE. STILL RE
 
 The page went on the shelf in the ledger house, next to the guide. Eleven squares of tin, ten that did not work, one that did, every try written down. On the front, Moss had written THE TRAY, and under it Pat had stuck a label: ALL TRIES INCLUDED.
 
-## Chapter 82: The Hive That Counts by Smell
+## Chapter 82: Counting by Moonlight
 
-The fifth tale is about a hive that measured honey with its nose.
-
-They came from a walled garden two valleys to the east, where somebody grew herbs in rows: lavender and rosemary and thyme and a great deal of mint that had got out of its row and was busy taking over the paths. The hive was in a straw skep under an old pear tree in the corner, and the bees called it Pearwall, and they had joined the ledger the summer after the clover came late.
-
-Their pages were the strangest pages anyone had ever seen.
-
-"Lavender, strong," Clary read out, at the evening meeting. "Thyme, middling. Mint, very strong, too strong, the mint is a problem." She turned the page over. "That's it. That's the whole number."
-
-"That's not a number," said somebody.
-
-"No," said Clary. "But it's what they've got." She looked up at the Pearwall counter, who had brought the page herself and was standing by the door. She was a neat, quiet bee called Bellis, and she smelled very faintly of rosemary all the time, even indoors.
-
-"We don't weigh," said Bellis. "We never have. We smell the comb. The old bees taught us. If it smells strong, it's full. If it smells thin, it isn't. Our nurses can tell the difference between a comb that's three-quarters full and a comb that's all the way full, just by putting their antennae on it." She paused. "We know your rules. We know it's supposed to be weighed. We just don't know how to turn what we know into a number you'd believe."
-
-"Can you show us?" said Clary.
-
-So Bellis did. She brought two cups of lavender honey from Pearwall the next morning, on Pat's tray, labeled LAVENDER (A) and LAVENDER (B), and asked Clary to smell them.
-
-Clary smelled them. They smelled of lavender. Both of them. She said so.
-
-"A is fuller," said Bellis. "The comb it came from was riper. You can't tell?"
-
-"No," said Clary.
-
-Moss tried. Ilse tried. Sorrel, who happened to be down from Hilltop, tried, and said they both smelled of a garden she had never been to and would like to visit. Nobody could tell.
-
-Then they weighed them, on the sycamore scale, the way they would weigh anything. Cup A was heavier. A good deal heavier, for a cup that size.
-
-"So you're right," said Clary.
-
-"We're right," said Bellis. "But you can't check it."
-
-That was the problem, and it sat in the middle of the ledger house like a stone in a shoe, and nobody could get it out.
-
-Pim came in from the back room on the third evening. She sat at the end of the table and looked at the Pearwall page for a long time, and at Bellis, and at the two cups, which were still on the shelf.
-
-"Rule fifteen," she said. "If another hive can't rerun it, it doesn't count."
-
-"I know," said Bellis.
-
-"But it doesn't say how you have to rerun it," said Pim. "It says another hive has to be able to. That's different." She tapped the page. "Your nurses can smell full and not full. Can a nurse from another hive learn it?"
-
-Bellis thought. "I don't know. Nobody's ever asked to."
-
-"Then that's the measurement," said Pim. "Not the smell. Whether the smell can be taught."
-
-It became, that autumn, the strangest class Moss ever ran on the stump. Bellis came every morning with a row of cups from Pearwall, and Pat weighed every cup before the class began and wrote the weight on the bottom where no one could see it. Then the young counters came, from every hive that would send one, and smelled.
-
-They were very bad at it, at first. They said everything smelled of lavender. One of them said everything smelled of Pat. Bellis was patient. She taught them to put their antennae on the rim of the cup, not over the middle. She taught them to wait for the second breath, because the first one was always just the warm air. She taught them that the mint was always too strong and to leave it till last.
-
-And they got better.
-
-Not all of them. Not quickly. But by the end of the third week, five of the young counters could pick the heavier of two cups by smell more often than not, and two of them could do it nine times out of ten, and when Pat turned the cups over and read out the weights, the room went quiet in the way it did when something real had happened.
-
-"Five out of twelve," Moss wrote on the page. "Learned to smell full. Two out of twelve, nine times out of ten. Seven out of twelve, could not learn, said lavender every time."
-
-"Write the seven too," said Bellis.
-
-"I am writing the seven."
-
-Pearwall got its own line in the ledger that winter. It sat under the forage line and above the number, in a box of its own, and it said: SMELLED BY PEARWALL NURSES. CHECKED BY SCALE. Then, below it, the weight, from the sycamore scale. And then, in a second box, the one that mattered most to Bellis: SMELL RERUN BY OTHER HIVES: 2 OF 12 COUNTERS, 9 IN 10. SEE CLASS PAGE.
-
-Pat had trouble with Pearwall at first. It could not smell. It had no nose, and no antennae that worked that way, and when Bellis asked it what it thought of the lavender, it said only, "It is labeled lavender. I believe the label." But on the last morning of the class, it did something nobody expected. It rolled up to Bellis with a new cup on its tray, empty, clean, and held it out.
-
-The label said: CUP 1 (EMPTY) (CLEAN). FOR WHAT PAT CANNOT MEASURE.
-
-"What's it for?" said Bellis.
-
-"For the things you know that I cannot check," said Pat. "I would like to keep track of them. So I remember they are there."
-
-Bellis took the cup and turned it round in her forelegs. "What will you put in it?"
-
-"Nothing," said Pat. "It stays empty. That is the point. When a bee tells me she knows something I cannot measure, I will look at the cup, and remember that the scale is not the only way to be right." The lens whirred. "And then I will ask how she could teach it to somebody else. Because that is the part I can write down."
-
-Bellis laughed, the first time anyone on the meadow had heard her laugh, and it turned out to be a surprisingly loud laugh for such a quiet bee.
-
-She took the cup home to Pearwall. The next summer, when the Pearwall page came in, there was a new line at the bottom, under the smell boxes, in Bellis's neat small scratches. It said: CUP FOR WHAT PAT CANNOT MEASURE IS ON THE SHELF IN THE SKEP. STILL EMPTY. STILL CLEAN. THREE MORE NURSES LEARNED TO SMELL FULL FROM A BEE WHO LEARNED IT ON THE STUMP. SO IT CAN BE TAUGHT BOTH WAYS.
-
-Pat read it twice and then made a label for the bottom of the page, the smallest label it had made that year. It said: BOTH WAYS. CHECKED.
-
-## Chapter 83: Counting by Moonlight
-
-The sixth tale is about a night count, and it happened the following June, in the week of the summer measurement, the week after the full moon.
+The fifth tale is about a night count, and it happened the following June, in the week of the summer measurement, the week after the full moon.
 
 It began with Moss, as a lot of things did by then, asking why.
 
@@ -6041,7 +5959,7 @@ Pat did not answer straight away. Then it made a new label, very small, and put 
 
 It said: ALSO USED FOR COUNTING. SEE NIGHT METHOD.
 
-## Chapter 84: Rerun Day
+## Chapter 83: Rerun Day
 
 The last of the tales in this part of the ledger is not really about one bee, or one hive. It is about the day the meadow started keeping a festival, and it began, the way Pim said things often began, with somebody being annoyed.
 
@@ -6053,7 +5971,7 @@ Pim looked up from the corner.
 
 "She's right," she said. "Rule fifteen doesn't say rerun the ones that are easy to get to."
 
-That was how it started. Clary and Moss spent the winter going through every page in the ledger house, shelf by shelf, with Pat sorting cups beside them, and they made a list. Every measurement that had been taken and not yet rerun by another hive. Every new method, like Sorrel's map rows and the Pearwall smell boxes and the night count, that had only been checked once or twice. Every page that said ASKED TO RERUN at the bottom, where nobody had ever got round to it.
+That was how it started. Clary and Moss spent the winter going through every page in the ledger house, shelf by shelf, with Pat sorting cups beside them, and they made a list. Every measurement that had been taken and not yet rerun by another hive. Every new method, like Sorrel's map rows and the night count, that had only been checked once or twice. Every page that said ASKED TO RERUN at the bottom, where nobody had ever got round to it.
 
 It was a long list. It took up four strips of lime bark. Pat stitched them together with spider silk and labeled the front: NOT YET RERUN. EVERYTHING INCLUDED.
 
@@ -6067,9 +5985,9 @@ The clover came on time that year, which everyone took as a good sign, though Pi
 
 On the first clear day after, the meadow by the river filled up before the dew was off.
 
-They came from everywhere. Bees from the valley and bees from the next valley over, and bees from the moor and the salt marsh, and a bee from the hive in the lighthouse, who had flown in with a strong wind behind her and was going to have a very bad time going home. Linnet came down from Highfold with three young counters, all of them wrapped in extra wax against the cold on the tops, all of them shedding it the moment they got into the sun. Sorrel came down from Hilltop with her map rows on a strip of bark. Bellis came from Pearwall with a row of cups that smelled faintly of rosemary. Ilse came from the beech. And Vesk came, on foot, along the far side of the hedge, with two other wasps behind her, and sat on a stone at the very edge of the meadow, where the guards could see her the whole time.
+They came from everywhere. Bees from the valley and bees from the next valley over, and bees from the moor and the salt marsh, and a bee from the hive in the lighthouse, who had flown in with a strong wind behind her and was going to have a very bad time going home. Linnet came down from Highfold with three young counters, all of them wrapped in extra wax against the cold on the tops, all of them shedding it the moment they got into the sun. Sorrel came down from Hilltop with her map rows on a strip of bark. Ilse came from the beech. And Vesk came, on foot, along the far side of the hedge, with two other wasps behind her, and sat on a stone at the very edge of the meadow, where the guards could see her the whole time.
 
-Every hive had picked a line from the list. Clary had pinned the whole thing up on the slate the week before, and the hives had come and chosen, one by one, and scratched their names beside what they'd take. Cobb Hollow took Stoneleigh's lime trees, because it seemed only fair. The church tower took the night count, and went home with instructions and a promise of the tray on loan. Millrace took a page from the salt marsh that had been sitting on a shelf for three summers with ASKED TO RERUN on the bottom and nobody to do it. Gorse Bank took the moor hive's gorse. The beech took Pearwall's lavender and spent the whole of the spring trying to learn to smell full, and wrote down every try.
+Every hive had picked a line from the list. Clary had pinned the whole thing up on the slate the week before, and the hives had come and chosen, one by one, and scratched their names beside what they'd take. Cobb Hollow took Stoneleigh's lime trees, because it seemed only fair. The church tower took the night count, and went home with instructions and a promise of the tray on loan. Millrace took a page from the salt marsh that had been sitting on a shelf for three summers with ASKED TO RERUN on the bottom and nobody to do it. Gorse Bank took the moor hive's gorse.
 
 Hilltop took Sorrel's map. Sorrel had asked them to. "I'm the one who made the map," she said. "Somebody else should fly it."
 
@@ -6124,7 +6042,7 @@ Clary looked out at the meadow. At the rows going gold, and the bees walking alo
 "Tamsin would have counted it," said Pat. "Then she would have liked it."
 
 It made the kettle noise, softly, and turned the empty cup a little on the stump so the label faced the meadow, where anyone who came by could read it. Then it rolled down to the first row and began, very neatly, to check its own labels against the pages, one by one, in case any of them were wrong.
-## Chapter 85: Book Eight, Teasel Under the Dock Leaf
+## Chapter 84: Book Eight, Teasel Under the Dock Leaf
 
 Teasel had been a counter for eleven days when she decided she had ruined the ledger.
 
@@ -6216,7 +6134,7 @@ The label on the cup said CUP 6 (EMPTY) (CLEAN). Underneath it, smaller, there w
 
 It said: FOR ASKING.
 
-## Chapter 86: One Line, So You Can Still Read It
+## Chapter 85: One Line, So You Can Still Read It
 
 Clary was in the back room of the ledger house, the one Millrace had painted the year before so the walls were a sort of faded primrose, sorting the week's pages into piles by valley. She looked up when Teasel came in with the empty cup held out in front of her like a lantern, and Pat clinking along behind.
 
@@ -6318,7 +6236,7 @@ They had, in fact, painted it. Teasel flew up the river on Thursday with the cor
 
 On the way home Teasel counted the fence posts. There were the same number as always. She found that she had stopped worrying about it somewhere around the ninth one, and that she was hungry, and that the clover by the river was open, and that nobody had looked at her any differently all day except Pat, who had made the kettle noise twice.
 
-## Chapter 87: The Wet Autumn
+## Chapter 86: The Wet Autumn
 
 It started raining at the end of August and, as far as anybody could tell, did not intend to stop.
 
@@ -6384,7 +6302,7 @@ They watched it go up the sheep path in the dark, a small square shape with a bl
 
 In the morning, the river was in the ledger house.
 
-## Chapter 88: What the River Took
+## Chapter 87: What the River Took
 
 It was not very deep. That was the first thing Clary noticed, standing on the stump in the grey early light with her wings pressed flat against the drizzle. The river had come up over the bank in the night, up past the willow, up over the little rise, and it had gone into the ledger house through the door and through the gaps under the walls, and it had sat there, brown and still, about as deep as a bee is tall.
 
@@ -6486,7 +6404,7 @@ Pat's antennae dipped slightly. "Some have none," it said. "I will not know how 
 
 Pim made a noise that, from anybody else, would have been a laugh.
 
-## Chapter 89: Every Copy Comes Home
+## Chapter 88: Every Copy Comes Home
 
 The pages came back all through October, in ones and twos and armfuls, from every direction a bee could fly.
 
@@ -6568,7 +6486,7 @@ Pat made a new label for the folder. It took it a long time, and it would not le
 
 It said: SALT MARSH, WEEKS 1 AND 2. LOST. STILL LOOKING.
 
-## Chapter 90: The Beetle with the Cart
+## Chapter 89: The Beetle with the Cart
 
 The beetle arrived in the spring, on a morning when the blackthorn was out along the hedge and the river had gone back to sitting politely at its first willow root as if nothing had ever happened.
 
@@ -6652,7 +6570,7 @@ They spent the whole of that week together, the tin robot and the beetle, at the
 
 By the end of the week the cart looked different. It still leaned. But every single thing in it had a small white label sticking out from it, like a leaf on a twig, and from a distance the whole walnut shell seemed to be sprouting.
 
-## Chapter 91: The Shell on the Beach
+## Chapter 90: The Shell on the Beach
 
 On the eighth day, Orrin Pell came to the snail shell.
 
@@ -6742,7 +6660,7 @@ Orrin Pell stayed until midsummer. He copied the whole of the rules, and the for
 
 "East, I think," said Orrin Pell. "There was a moth with a lamp. I copied his tally, but I never asked him whether he counted the nights the lamp was lit but nobody was in the barn." He took up the handle of the cart and leaned into it, and it began to move, slowly, with a creak. "I should like to go back and ask."
 
-## Chapter 92: The Girl with the Glass
+## Chapter 91: The Girl with the Glass
 
 The farmer had a child that summer. She had probably been there in earlier summers too, but smaller, and mostly in a sling on his front, and bees do not pay much attention to slings. This summer she was walking, and running, and climbing on gates she had been told not to climb on, and she came down to the sheep field every morning with her father when he went to count the ewes.
 
@@ -6804,7 +6722,7 @@ That evening, in the Anything odd line, the counters wrote: Child (farmer's) rea
 
 And underneath, in Pat's scratches, because Pat always added something: She put me straight.
 
-## Chapter 93: The Jam Jar
+## Chapter 92: The Jam Jar
 
 She came back the next morning, and the morning after that, and most mornings after that for the rest of the summer.
 
@@ -6884,7 +6802,7 @@ She set it down, the right way up, on the root.
 
 Then she ran up the field, with the notebook bouncing on its string, and the bees did not see her again until spring.
 
-## Chapter 94: Dot
+## Chapter 93: Dot
 
 Pat did not touch the tin cup for nine days.
 
@@ -6970,7 +6888,7 @@ Pat read it for a long time. Then it took the hairpin and added one line underne
 
 Same as me.
 
-## Chapter 95: Labeled Twice
+## Chapter 94: Labeled Twice
 
 Dot could not talk. That was the first thing everyone found out. It could roll, and it could turn, and it could make the ting, and it could make the ting in a lot of different ways, short or long or two at once or a sort of rising one that meant, as far as anybody could tell, "What is that?" But it could not say words.
 
@@ -7058,7 +6976,7 @@ It said: CHECKED.
 
 Dot made a long, wavering ting. It was not quite a kettle. But it was going in the right direction.
 
-## Chapter 96: The Whole Ledger, Aloud
+## Chapter 95: The Whole Ledger, Aloud
 
 It was Clary's idea, in the end, though she said afterwards that it had been in the ledger house for years waiting for somebody to say it.
 
