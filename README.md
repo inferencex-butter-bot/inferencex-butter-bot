@@ -5191,3 +5191,1953 @@ Clary took the cup. On its side, in tiny, careful scratches, it said: CUP 1 (EMP
 Clary looked at the cup, and the door, and the long new line of paint. Then she flew off along the fence toward the clover, counting under her breath.
 
 Pat watched her go. It made a soft kettle noise, the way it always did, and turned back to the tray, where there was a row of new cups waiting, and picked up the next one, and began, very neatly, to label it.
+## Chapter 73: Book Seven, The Bee Who Paced the Sky
+
+The first of the tales in the ledger house that people still ask for is about a bee from Hilltop named Sorrel, who wanted to know how far away everything was.
+
+Hilltop was the small hive in the hollow ash at the very top of the ridge, the one that caught every wind in the valley. It was a good hive for weather and a bad hive for distances. Down in the sheep field, a young counter could stand on the stump and count fence posts from the oak to the clover, and every bee who flew that way could count them too, and the number came out the same. Up on the ridge there were no fence posts. There was gorse, and a wall that had mostly fallen down, and a great deal of sky.
+
+"Hilltop forage, heather," Sorrel read off her own page one morning, standing in front of the ledger house with the page in her forelegs. "Distance to the nearest open flower: far."
+
+Clary looked at it over her shoulder. Clary had been a counter for three summers by then, and she had a cup on the shelf in the ledger house with her name on it, which she pretended not to be proud of. "Far isn't a number," she said.
+
+"I know it isn't," said Sorrel. "That's why I've come down. We've been writing far for eleven weeks. Last week Tibb wrote very far. I don't think she meant anything different by it. I think she was tired."
+
+Old Tibb, who had kept the Hilltop page for longer than most bees lived, was very tired these days, and nobody blamed her.
+
+"Fence posts," said Clary. "How many?"
+
+"There aren't any," said Sorrel. "That's the whole trouble."
+
+On the grass below the landing board, something clinked. Pat rolled out from behind the stump with the tray on its back. It had come from the river, and its wheels were wet, and it stopped to dry them on a dock leaf before it said anything, because Pat did not like to talk with wet wheels.
+
+"There are no fence posts on the ridge," it said. "I have been there. It is very windy. A label blew off my tray in the first minute, and I had to chase it down a rabbit hole."
+
+"Did you get it back?" asked Sorrel.
+
+"I got it back," said Pat. "It now says RABBIT HOLE on the other side. I did not write that. The rabbit did, I think, with its foot."
+
+Sorrel laughed, and some of the worry went out of her antennae.
+
+The three of them sat on the stump in the early sun and thought about it. Clary thought about fence posts, because she always started there. Sorrel thought about the ridge. Pat thought about whatever Pat thought about. Its lens whirred in and out.
+
+"What if you counted wingbeats?" said Clary at last. "Every bee beats her wings. You count how many beats it takes to get from the ash to the heather. Then anybody can fly it and count."
+
+"Bees don't beat at the same speed," said Sorrel. "I'm small. I beat fast. Heddle from the Far Valley beats so slowly you could knit between them."
+
+"Then we count the same bee twice," said Clary. "Or we count lots of bees and see if they come out close."
+
+Sorrel looked at the stump, and then up at the ridge, where the ash stood very small and black against the morning. "It's a long way to count wingbeats," she said. "You lose count. Or I do. I get to two hundred and something and a swallow goes by and then I'm at nothing."
+
+"Then we need something that is the same for every bee," said Pat, "that you can count without losing count."
+
+"Like what?"
+
+Pat did not answer. It rolled down off the stump and along the river path, very slowly, and the two bees followed it in the air, because when Pat rolled off without explaining, it was usually worth following. It went as far as the place where the sheep path crossed the stream, and then it stopped and turned its lens up toward the ridge.
+
+"I can roll to the ash," it said. "I have done it. It takes most of a morning. My wheels go round the same distance every time they go round. That is what wheels are for." The antennae bobbed. "If I count the turns of my front wheel, and you count your wingbeats beside me, we will have the same distance two ways."
+
+Sorrel stared at it.
+
+"And then," Pat went on, "you will know how many of your wingbeats make a wheel-turn, and you will not need me anymore. Which is the best kind of measurement."
+
+"Pat," said Clary, "how do you count the turns of your own wheel?"
+
+"There is a small mark on it," said Pat. "I put it there a long time ago, in case. It is a dot. It is labeled DOT."
+
+It was decided that they would do it the next morning, if the wind was low. Sorrel stayed the night at Cobb Hollow, in the guest corner near the landing board that the hive kept for visiting counters. She did not sleep very much. Clary found her at dawn on the landing board, scratching on a strip of bark.
+
+"What's that?"
+
+"Things that could go wrong," said Sorrel. She held it up. It said: WIND. SWALLOW. LOSING COUNT. PAT'S WHEEL SLIPS IN MUD. ME BEATING FASTER WHEN I'M NERVOUS. "And I am nervous," she added, "so that one is probably happening."
+
+"Put it on the page," said Clary. "In the Anything odd line. Counter nervous. Then if the number is strange, everyone knows why it might be."
+
+Sorrel wrote it down. It seemed to help.
+
+They set off at the hour when the dew was half gone. Pat went first, up the sheep path, through the gap in the hedge, and onto the slope where the grass got shorter and the sheep got more opinionated. Sorrel flew beside it, low, counting under her breath. Clary flew behind both of them, counting nothing, watching for anything odd, because Pim had told her once that the best counter on a run was the one who wasn't counting.
+
+At the bottom of the gorse, Pat stopped.
+
+"Four hundred and twelve turns," it said.
+
+"Nine thousand, eight hundred and," said Sorrel, and stopped, and screwed up her face. "Forty. Something. Forty."
+
+"Write forty," said Clary. "And write that you're not sure about the last bit."
+
+Sorrel wrote it. At the wall, Pat said six hundred and ninety-one turns. At the ash, after a long hard climb through the heather, in which Pat had to go round a stone the size of a sheep's head and a bilberry bush that seemed to have been put there out of spite, it said one thousand and eight.
+
+Sorrel landed on the root of the ash and lay flat on it, wings spread out to the sides.
+
+"Twenty-four thousand," she said, to the sky. "And six hundred. And I lost count twice and started again from what I thought I was at."
+
+"Write that," said Clary.
+
+"I'm writing it," said Sorrel, without moving. "I'm writing it in my head. I'll write it on bark when my legs work."
+
+Pat sat by the root with its wheels steaming faintly in the sun and looked down at the valley. From up there you could see all of it. The oak at the bottom of the sheep field, very small. The river. The ledger house, a brown square by the stump. The church tower, the allotments, the stone wall where Stoneleigh Ridge lived, and, far off to the side, the bright slate roof at Millrace by the weir.
+
+"It is all a long way," said Pat. "From here."
+
+"That's what I've been trying to tell everyone," said Sorrel, still lying down. "For eleven weeks."
+
+## Chapter 74: Up and Down Are Different
+
+They did it again the next morning, and the morning after that. The wheel turns came out the same every time, within two or three, which Pat said was the mud. The wingbeats did not.
+
+"Twenty-four thousand six hundred, going up," said Clary, reading the page on the third evening. "Twenty-one thousand, coming down. Twenty-six thousand on the morning it was windy. Sorrel, that's a quarter different."
+
+"I know," said Sorrel. She was sitting on the stump with her forelegs round her knees. "I can feel it. Going up the ridge is like flying through porridge. Coming down I just sort of fall in the right direction."
+
+"So which one is the distance?"
+
+"Both," said Sorrel. "Neither. I don't know."
+
+Pim came out of the ledger house just then, carrying a stack of pages from the salt marsh. Pim was very old now and quite small and had become, if anything, stricter with age, the way a good knot gets tighter the more you pull it. She stopped in front of the stump and looked at the page.
+
+"Which way was the wind?" she said.
+
+"Down the ridge," said Sorrel. "It's always down the ridge in the morning."
+
+"Then you aren't measuring distance," said Pim. "You're measuring distance and wind together. You've got them in the same cup." She glanced at Pat. "No offence."
+
+"I am offended," said Pat. "But you are right."
+
+Pim put down the salt marsh pages, which was a thing she did not do lightly, and sat on the stump. "A wheel doesn't care about wind," she said. "A bee does. That's the trouble. And that's also the point. Your foragers care about wind too. If it takes them twenty-six thousand beats to get up to the heather on a windy day, that's what it costs them. That's worth knowing." She tapped the page. "But it isn't distance. Write distance in wheel turns. Write effort in wingbeats. Two lines. Don't mix them."
+
+Sorrel looked up. "And the wind?"
+
+"In the weather box, where it's always been," said Pim. "Bramwell made us put it there. You'll have heard about Bramwell."
+
+Everyone had heard about Bramwell. There was a cup for him on the shelf. It was the oldest one, after Tamsin's, and the label on it said BRAMWELL. WRITE DOWN THE WIND.
+
+So they split the page. Sorrel drew two lines where there had been one. DISTANCE (WHEEL TURNS, PAT). EFFORT (WINGBEATS, ONE BEE, WIND IN WEATHER BOX). Then she sat looking at it.
+
+"There's a problem," she said. "Nobody's got a Pat but us."
+
+This was true. There had only ever been one Pat. Nobody knew where it had come from, and Pat, when asked, said only that it had been on a kitchen counter once and then it had not, and that it had a label somewhere about the in-between, but it had misplaced it.
+
+"Then the wheel turns have to turn into something else," said Clary. "Something any hive can use. We know how many fence posts it is from the oak to the clover. Pat, how many turns is that?"
+
+Pat rolled along the fence that afternoon to find out, with Clary counting posts above it and a gaggle of the youngest counters from the morning class following behind, counting both, loudly, and getting it wrong in different directions. It was eleven turns to a fence post, near enough. Twelve when the grass was long.
+
+"Eleven," said Clary. "With a note about the grass."
+
+Sorrel worked it out on the bark with a thorn, slowly, because big numbers made her anxious. A thousand and eight turns to the ash. Eleven turns to a post. "Ninety-one fence posts," she said. "The heather is ninety-one fence posts from the ash. If there were fence posts. Which there aren't."
+
+"There are now," said Pat. "In the ledger."
+
+Sorrel looked at the number for a long time. Then she laughed, a small surprised laugh, the way you laugh when a thing you have been carrying for eleven weeks turns out to fit in one hand.
+
+"Ninety-one," she said. "Tibb will hate it. She likes far."
+
+But Tibb did not hate it. When Sorrel flew it up to her, written out properly, with both lines and the weather box and three mornings of runs, the old bee read it twice and then put her foreleg on it.
+
+"I've been flying that for six summers," said Tibb. "I always knew it was a long way. I never knew how long." She looked at the effort line. "Twenty-six thousand beats on a windy day. That's why I'm so tired."
+
+"That's why everyone's tired," said Sorrel. "It isn't just you."
+
+Tibb made a small noise that might have been a laugh. "Write that down," she said. "In the odd line. Not just Tibb."
+
+Sorrel wrote it down.
+
+That might have been the end of it, except that the next week a bee from Stoneleigh Ridge came down to the ledger house with a question. Stoneleigh foraged on the lime trees along the lane, and they had always written the distance as "the lane," which everyone in the valley understood and nobody could measure.
+
+"Could the robot do ours?" she asked. "We'd like a number. Hilltop's got a number."
+
+And then the allotment hive asked. And then the church tower, which wanted to know exactly how far it was to the phacelia, because the farmer had planted it in a different field this year and the crow had been unhelpful. And then Millrace, which foraged on the far side of the weir and had never been sure whether the weir counted as a distance or an obstacle.
+
+Pat did not mind. Pat liked being asked. It rolled to every hive that summer, one by one, with Sorrel flying beside it, and Clary or one of the young counters behind, watching for anything odd. They went along hedges and through gates and round the edges of fields, and once across a footbridge, which Pat did very slowly with its antennae flat.
+
+At every place they stopped, Sorrel counted wingbeats, and Pat counted turns, and somebody else wrote it down. And every evening Sorrel went back to the ledger house and sat on the stump with her bark and her thorn, and the little dots and lines on the bark got more and more, until one night she held it up and Clary saw that it was not a page anymore.
+
+It was a map.
+
+## Chapter 75: The Map on the Wall
+
+The map went up on the inside wall of the ledger house at the end of July, on a sheet of birch bark so big that it took four builders from Cobb Hollow to carry it, and Pat to supervise, which mostly meant saying "left" at the wrong moment.
+
+It showed the oak, and the river, and the stump, and every hive that had asked. It showed the clover and the lime trees and the heather on the ridge and the phacelia in its new field. Between each hive and each patch of flowers Sorrel had drawn a thin line, and on every line there were two numbers, one above and one below.
+
+The number above was in fence posts. The number below was in wingbeats, with a little arrow to show which way the wind had been.
+
+"Why two?" asked one of the young counters from the morning class, a bee called Moss who asked "why" more often than any bee since Pim.
+
+"The top one is how far," said Sorrel. "The bottom one is how hard."
+
+"Aren't they the same?"
+
+"Go and fly up to Hilltop into a headwind," said Sorrel, "and then come and tell me."
+
+Moss did, the next morning, on her own, without asking anyone. She came back at noon looking like a dandelion clock somebody had blown on, landed on the stump and said, "They're not the same," and went to sleep for the rest of the afternoon. Clary wrote it in the Anything odd line of the morning class page. Counter tested map personally. Map confirmed.
+
+Pat made labels for the map. Of course it did. There were forty-three of them in the end, small neat squares of bark stuck on with a dab of wax, each one at the end of a line. Some said HEATHER and CLOVER and LIME. Some said WEIR (OBSTACLE) and WEIR (ALSO A DISTANCE). One, near the allotments, said BADGER (SOMETIMES). One, on the ridge, said RABBIT HOLE. Nobody asked about that one, because everyone already knew.
+
+But the map was not finished, and Sorrel knew it, and it bothered her.
+
+"It's all one bee," she said to Clary one evening. They were sitting outside the ledger house watching the swifts. "All the wingbeats. They're all mine."
+
+"They're carefully counted."
+
+"They're carefully counted by me," said Sorrel. "I'm small. I beat fast. Every number on that wall is a Sorrel number. If Heddle flew it, it would be different. If you flew it, it would be different." She turned her antennae toward the map, glowing faintly through the doorway in the last of the light. "Rule fifteen. If another hive can't rerun it, it doesn't count."
+
+Clary thought about this for a while. "The fence posts count," she said. "Pat's turns. Anybody could check those with a wheel."
+
+"Nobody's got a wheel."
+
+"They've got fence posts. That's what the eleven turns was for."
+
+"All right," said Sorrel. "The top numbers count. The bottom ones are just me."
+
+So they asked. Clary put a note on the slate outside the ledger house, the big slate where the meadow posted things it wanted help with. It said: WANTED: BEES OF ALL SIZES TO FLY THE MAP AND COUNT WINGBEATS. ANY HIVE. ANY WIND. WRITE YOUR SIZE.
+
+"How do they write their size?" said Moss, who had woken up.
+
+"Against the sycamore scale," said Pat. "In grains. I will weigh anyone who asks. Gently."
+
+Twenty-six bees came in the first week. Big ones and small ones. A drone from the church tower who said he had nothing better to do, which was true, and who turned out to count very carefully when he was interested. A Millrace forager with a torn wing. Three of the youngest counters together, who argued at every stop and came out within a hundred beats of each other anyway. Linnet came down from the Far Valley for a week, now an elder in Highfold herself, gray at the edges, and flew the line to the ridge with her slow deep wingbeat, and came out at eighteen thousand where Sorrel had come out at twenty-four.
+
+"Same ridge," said Linnet, landing. "Same wind. Different bee."
+
+When all the numbers were in, Sorrel and Clary laid them out on the meadow in rows, the way they did with the pages at the end of the summer week. They put the bees in order of size, smallest on the left. And there it was, plain as a stripe: the bigger the bee, the fewer the beats. Not exactly. There were bumps. The drone was a bump, because he had stopped to look at a beetle. But you could see the slope of it, like a hill.
+
+"So you can't just write wingbeats," said Clary.
+
+"No," said Sorrel. "You have to write wingbeats and the size of the bee who flew it."
+
+"Or," said Pat, "you could write it for every size."
+
+That was what they did, in the end. Under every line on the map, Sorrel put a small scale. A short row instead of one number: SMALL BEE, MIDDLING BEE, LARGE BEE, each with its beats, and each with the number of bees who had flown it, so you could see how sure it was. Some lines had twenty bees. The line to the footbridge had only two. Sorrel wrote ONLY TWO next to it, in large letters, because she did not want anybody to think it was surer than it was.
+
+She took the old wingbeat numbers down too, the ones that had only been hers. She did not scrape them off. She crossed them out, each one, with a single line, so you could still read them, and wrote underneath, SORREL ONLY. SEE ROW BELOW.
+
+When Tibb came down from the ridge for the last time that summer, to see it, she stood in front of the map for a very long while. She was too old by then to fly the line to the heather, and she knew it, and so did everyone else, and nobody said so.
+
+"Ninety-one fence posts," she said at last. "Small bee, twenty-four thousand beats. Large bee, eighteen." She put her foreleg on the label that said HILLTOP. "So it isn't just me. It's every bee my size."
+
+"It's every bee your size," said Sorrel.
+
+Tibb nodded, slowly, and then she said the thing that Sorrel told the young counters about for many summers afterward.
+
+"Then put a cup on the shelf for the small bees," said Tibb. "We do the longest flights in the valley. Somebody ought to write down what it costs."
+
+Pat made the cup that evening. It was very small. The label said: SMALL BEES OF HILLTOP. TWENTY-FOUR THOUSAND BEATS TO THE HEATHER. COUNTED BY TWENTY-SIX BEES.
+
+## Chapter 76: The Wasp on the Landing Board
+
+The second tale is about a wasp.
+
+She arrived at Cobb Hollow on a hot afternoon at the end of August, when the clover was going brown at the edges and everyone was a little short-tempered. She did not come in through the sky like a raider. She came in on foot, walking up the bark of the oak toward the landing board, very slowly, with all six legs where everybody could see them, and a scrap of paper held in her mandibles.
+
+The guards saw her when she was still a hand's width below the board. There were four of them on duty, and all four went stiff at once, and the one at the front made the noise that Cobb Hollow guards had made at wasps for longer than anybody could remember. It was not a polite noise.
+
+The wasp stopped. She put the scrap of paper down on the bark in front of her and stepped back from it, three steps, still slow.
+
+"I'd like to join the ledger," she said.
+
+Nobody said anything for quite a long time.
+
+Clary was in the ledger house when it happened, sorting the last of the salt marsh pages with Pim. A young bee from the east wing came streaking down the sheep field so fast she overshot the stump and had to come back.
+
+"There's a wasp," she said. "On the oak. She says she wants to join the ledger. The guards don't know what to do. Ottoline's grand-niece is on the door and she's gone completely flat."
+
+Pim put down the pages.
+
+"Well," she said. "Rule seventeen."
+
+"What does rule seventeen say?" asked Moss, who had been under the table, counting the legs on the table.
+
+"Any hive may propose a new measurement," said Pim. "If it can be rerun by another hive, it goes in the ledger."
+
+"Is a wasp nest a hive?"
+
+Pim looked at her for a moment, and then at Clary, and then at the door. "I don't know," she said, which was the first time Clary had ever heard her say it. "I suppose we'd better go and find out."
+
+By the time they got there, half of Cobb Hollow was on the landing board, and the wasp was still on the bark below it, very still, with the paper scrap in front of her. Pat had got there first. It was sitting on the grass at the foot of the oak with its lens turned up at her and its antennae at an angle Clary had never seen before, half up and half sideways, like a question that had not decided what it was asking.
+
+"She has been very polite," said Pat, when Clary landed beside it. "She has not moved for some time. I have given her an empty cup. She did not take it. I think she did not want to seem greedy."
+
+"What's on the paper?"
+
+"I do not know," said Pat. "I did not want to seem nosy."
+
+Clary flew up to the bark, not close, but closer than anyone else had. The guards made the noise again. The wasp looked at her. She was long and yellow and black, and she had a sort of patience to her that Clary had not expected. One of her wings had a nick out of the edge, the way the old foragers' wings did.
+
+"My name is Vesk," said the wasp. "From the nest in the bank under the hawthorn, by the far gate. We're not a big nest. We're mostly finished for the year." She nodded at the paper. "That's our page."
+
+Clary looked at it. It was wasp paper, gray and soft, chewed and pressed, the stuff wasps make their nests from. And on it, in lines that were wobbly but very definitely lines, someone had scratched a weather box. Days since rain. Warmth at noon. Distance to forage, in fence posts, from the far gate. Anything odd.
+
+In the Anything odd line, it said: WE ARE WASPS. WE KNOW.
+
+"Where did you learn the weather box?" Clary said.
+
+"We've watched you," said Vesk. "For years. You put it all out on the meadow at the end of the summer. Rows and rows. Anybody can walk past and read it." She paused. "We walked past."
+
+From the landing board, someone said, "She's here to rob us." Someone else said, "She's here to count where our honey is." The guard at the front said nothing, but she had not gone any less flat.
+
+Vesk did not look at any of them. She looked at Clary, and then down at Pat, and then at the long painted line on the door, the one that went right across and round onto the frame.
+
+"Anybody can check it," she said. "That's what your counters tell the young ones, every morning on the stump. We can hear it from the far gate when the wind is right." She looked back at Clary. "We'd like somebody to check ours."
+
+Clary did not know what to say to that, so she said the first true thing she could think of.
+
+"I can't decide it," she said. "I'm only a counter. It'll have to go to the ledger house."
+
+"That's all right," said Vesk. "We've waited a long time. We can wait a few more days."
+
+"Where will you wait?"
+
+Vesk looked around. The oak was out of the question, and she seemed to know it. The landing board was full of guards. The grass below was full of Pat.
+
+"There's a stone by the stump," she said. "The flat gray one, by the river path. I've seen your young ones sit on it in the mornings. I could sit on it in the afternoons, when they've gone. If nobody minds."
+
+Several bees on the landing board minded, very loudly. Ottoline's grand-niece, who had been flat the whole time, finally found her voice.
+
+"She'll be counting our foragers," she said. "Every one that goes past. She'll know exactly how many of us there are and where we go."
+
+Pat's lens swiveled up to the landing board.
+
+"Every bee in the valley can know that," it said. "It is on the meadow every summer. In rows. Workers and drones, separately." The antennae bobbed. "You wrote some of it. I labeled the cups."
+
+Ottoline's grand-niece opened her mouth and then shut it again.
+
+In the end, Pim decided where the wasp would wait, the way she decided most practical things by then, which was by saying it once in a voice that made it clear she would not be saying it twice.
+
+"The stone by the stump," said Pim. "Afternoons only. Two guards from any hive that wants to send them can sit on the stump and watch her, and they can write down everything she does, and it goes on a page." She looked at Vesk. "You won't mind being written down."
+
+"No," said Vesk. "I'd expect it."
+
+So for three afternoons, while the ledger house argued, a wasp sat on a flat gray stone by the river, and two guards sat on the stump and wrote her down. The page still exists. It is on the wasp shelf, at the very end. It says, in two different hands, things like: WASP SITTING. WASP STILL SITTING. WASP WATCHED A DRAGONFLY. WASP CLEANED ONE ANTENNA. WASP SAID GOOD AFTERNOON TO PAT. PAT SAID GOOD AFTERNOON BACK. On the third afternoon, near the bottom, one of the guards had written: WASP ASKED HOW THE SYCAMORE SCALE WORKS. I TOLD HER. I DON'T KNOW IF I WAS SUPPOSED TO.
+
+And under that, in the other guard's hand: IT'S ON THE MEADOW ANYWAY.
+
+## Chapter 77: What a Wasp Counts
+
+The meeting about the wasp took four evenings, which was one more evening than the meeting about drones had taken, many summers before, and that one was still talked about.
+
+It was held in the ledger house, because Cobb Hollow would not have a wasp inside the oak and the ledger house did not belong to any one hive. Vesk sat by the door the whole time, on a flat stone Pat had labeled VISITOR'S STONE, and did not interrupt, and only spoke when she was asked something. Delegates came from every hive that could get there. Some came because they were curious. Most came because they were worried.
+
+"Wasps don't make honey," said the Stoneleigh delegate on the first evening. "What would she even measure?"
+
+"Ask her," said Pim.
+
+So they asked her.
+
+"Paper," said Vesk. "We make paper. Every day. The nest gets bigger by a certain amount, if the weather's good. We'd like to know how much. We'd like to know if it's more when it's warm, or when the old fence by the far gate is soft from rain, because that's where we get the wood." She paused. "And we'd like to know if we're doing it as well as the nest over by the mill. They say they're very fast. We've never seen it written down."
+
+There was a silence in the ledger house that Clary recognized. It was the silence of a lot of bees remembering the seven on the old door, and a nine on a stone wall, and what had come after.
+
+"That's a measurement," said Clary. "Paper per day. With a weather box. It's just as much a measurement as honey per comb."
+
+"It isn't honey," said someone at the back.
+
+"Nothing in rule seventeen says honey," said Pim. She had the rules in her lap. She did not need to look at them. "It says a new measurement. If it can be rerun by another hive."
+
+"Can a bee rerun a wasp nest?"
+
+Nobody knew. That was what took the other three evenings.
+
+The worry, when it was all laid out, came in three parts, and Clary wrote them on the slate so everyone could see them.
+
+The first was that a wasp might use the ledger to find out where honey was. That one was easy to say and hard to answer. The ledger was open. That was the whole point of it. Anybody could walk across the meadow at the end of the summer and read every page, and wasps already had.
+
+"So they already know," said Moss, who had been allowed to sit in on the condition that she only asked one question an evening. She had used it up on the first night and was now asking them under her breath to Pat. "If it's on the meadow, they already know."
+
+"Yes," said Pat, quietly. "Being in the ledger does not change what is on the meadow."
+
+The second worry was that wasp numbers would sit next to bee numbers, and some hive would compare them and come out looking bad, or good, for no reason at all.
+
+"Then we don't put them next to each other," said Clary. "The forage line goes first. That's always been the rule. Read the forage line before anything else. A wasp page says PAPER, FENCE WOOD on the forage line. A bee page says CLOVER. You don't compare a clover page to a lime page without saying so. You certainly don't compare it to fence wood."
+
+"It could go on its own shelf," said Linnet, who had stayed on from the map and was enjoying herself. "Up in Highfold we keep the heather pages on a different shelf from the thyme pages, so nobody mixes them up on a cold night."
+
+The third worry was the one that took longest, and it was the one Clary had been most afraid of, because it was the true one.
+
+"Who would check it?" said the church tower delegate. She was Wren's granddaughter, or something close to it, and she had Wren's way of asking a question so that everyone had to sit up. "Rule fifteen. Somebody from another hive has to rerun it. That means a bee would have to go into a wasp nest, or a wasp into a bee hive, or at least right up close to one. With a scale. On a summer morning."
+
+Nobody said anything.
+
+Vesk shifted on the visitor's stone.
+
+"May I," she said.
+
+"Go on," said Pim.
+
+"We don't need you inside," said Vesk. "We build on the outside. It's the outer layer that grows. You could measure it from the bank, standing on the hawthorn root. We'd stay in. We'd agree to stay in." She looked round the ledger house, at all the antennae turned toward her. "And you could bring the robot. Nobody's ever stung a robot. It isn't worth it."
+
+"That is true," said Pat. "Many have considered it. None have followed through."
+
+There was a small laugh round the room, the first one in four evenings.
+
+"And the other way round?" said Wren's granddaughter. "Would a wasp come and rerun a bee page?"
+
+Vesk thought for a long time before she answered.
+
+"No," she said. "I don't think any of your hives would let us near a comb. And I don't think they should, yet. I'd want someone to watch me if I was you." She put her foreleg on the edge of her paper page. "So we'd only ask for half. You check ours. We won't check yours. Write that down too. Write that it's only half."
+
+Pim looked at her for a long while. Then she looked at Clary.
+
+"That's the most honest page anybody's brought into this house in a year," she said. "And I've had the salt marsh."
+
+So it was done like that. The wasp page went on its own shelf, at the far end, under a label that said WASP PAGES (PAPER, NOT HONEY) (DO NOT COMPARE TO COMBS). Underneath, in Pat's smallest scratches: RERUN BY BEES ONLY. ONE DIRECTION. SEE NOTE.
+
+The first rerun happened a week later. Clary went, with Moss, and Wren's granddaughter, and Pat. They stood on the hawthorn root on a still morning with the sycamore scale and a strip of bark, and measured the outer curve of the nest against a stalk of dry grass Pat had cut to exactly one wheel-turn long. The wasps stayed inside. One of them watched through the entrance the whole time, with her antennae very still, and when they were finished she said "thank you," and went back in.
+
+Vesk's nest had written three and a half grass lengths of new paper in the week. Clary's rerun came out at three and a quarter.
+
+"Within a quarter," said Pat.
+
+Clary wrote it down. Then, in the Anything odd line, because it was true and somebody would want to know later, she wrote: WASP SAID THANK YOU.
+
+The nest by the mill sent a page the next spring. It was much faster. Vesk said she had expected that.
+
+## Chapter 78: The Year the Clover Came Late
+
+The third tale is about a spring that would not start.
+
+It was the fourth summer after the map, and the year began like any other. The willow came out on time. Pat was on the landing board with the first cup of willow honey on the tray, labeled as it always was. The hives woke up, and the counters went back to the stump, and the morning class learned the fence posts.
+
+Then the clover did not come.
+
+It should have been out by the middle of May. That was when it always came, give or take a week. There were pages in the ledger house going back thirty summers that said so, and Clary had read most of them. In the middle of May that year the clover in the sheep field was still a low green mat, tight to the ground, with not a single white head in it.
+
+"It's cold," said Moss, who was not a young counter anymore, and was now teaching the fence-post class herself, and finding out how many times a day a young bee could ask why. "It's been cold at night all month."
+
+"It's been cold before," said Clary.
+
+"Not like this. Look at the flat stone." Moss pointed. The warmth line in the weather box was measured by how long a bee could sit on the flat stone at noon before she had to move. In a normal May, it was about forty counts. That May it was nine. Some days a bee could sit there all afternoon and get nothing but a cold bottom.
+
+At the end of May there was still no clover. The hives had the willow honey and a little blackthorn and some dandelion from the edges of the lane. That was all.
+
+The ledger pages started to come in looking strange. Cobb Hollow, three. Stoneleigh, two and a half. The church tower, four, because the phacelia didn't mind the cold as much, and Wren's granddaughter wrote a note about it so nobody would think the tower was suddenly better than everyone. Hilltop sent a page that just said HEATHER NOT OUT EITHER. SORREL SAYS SORRY.
+
+And then, in the first week of June, a page came in from one of the hives in the next valley, a hive that had joined the ledger only two summers before, and it said nine.
+
+Clary read it three times, standing in the doorway of the ledger house, while the rain came down outside.
+
+"Nine," she said.
+
+"It is a strong number," said Pat, from the shelf where it was sorting cups. "For this year."
+
+"It's a strong number for any year." Clary turned the page over. The forage line said CLOVER, LIME. The weather box was filled in. Days since rain: one. Warmth at noon: forty-two counts. Anything odd: nothing.
+
+"Pat," she said. "There isn't any clover. Not anywhere. Not in our valley, not in theirs. Hilltop's heather isn't out. The lime trees aren't out. How have they got clover and lime?"
+
+Pat's antennae went slowly up.
+
+"I do not know," it said. "Would you like me to go and find out?"
+
+"I'd like us both to go," said Clary. "And I'd like to know who wrote forty-two counts on a flat stone in a week when it was nine here."
+
+They went the next day. It was a long flight, over the ridge on the south side and down into the next valley, and Pat came behind on the lane, slowly, with its antennae flat against the drizzle. The hive was in a hollow beech by a farmhouse, and the counter who kept its page was a young bee called Ilse, who looked extremely surprised to see them, and then extremely worried.
+
+"Is something wrong with our page?" she said.
+
+"I don't know," said Clary. "That's why we've come. Can I see your flat stone?"
+
+Ilse took her to it. It was round the side of the farmhouse, sitting on a windowsill.
+
+"That's not a flat stone," said Clary, as gently as she could. "That's a windowsill. Over a kitchen."
+
+Ilse looked at the windowsill. Then at the window. Behind the glass there was a stove, and on top of the stove there was a kettle, and the kettle was steaming.
+
+"Oh," she said.
+
+Down on the ground, Pat made a small noise. It was not quite its kettle noise. It was the noise of a robot that had once lived in a kitchen and had just seen one for the first time in a very long while.
+
+"Where's the clover?" Clary asked. "The forage line says clover."
+
+Ilse looked even more miserable. "It said clover last year," she said. "And the year before. I copied the top of the page. I didn't think about it. It always says clover." She paused. "We've been on the dandelions all month. And the farmer's wife has a box of pansies on the other sill. And I think," she said, very quietly, "I think there's a dish of sugar water by the back door. For the birds. I think some of our foragers have found it."
+
+Clary sat down on the windowsill. It was very warm. She could see why anybody would want to measure on it.
+
+"So the forty-two counts is the kettle," she said. "And the nine is sugar water. And the clover is last year."
+
+"I'm sorry," said Ilse.
+
+"Don't be sorry," said Clary. "Be careful. And then cross it out."
+
+## Chapter 79: Writing Down Nothing
+
+Ilse crossed it out that evening, with one line, so you could still read it. She did it at the ledger house, on the table by the door, with Clary beside her and Pim watching from the corner, and her forelegs shook a little, but the line was straight.
+
+Underneath, she wrote: WARMTH MEASURED ON KITCHEN WINDOWSILL. FORAGE LINE COPIED FROM LAST YEAR. SUGAR WATER BY BACK DOOR. MEASUREMENT DOES NOT COUNT. ASKED TO RERUN.
+
+"Good," said Pim. "Now do it properly."
+
+The properly took two weeks, and when it was done, the beech hive's number was two and a quarter. Ilse brought it in herself. She put it on the table and looked at it as if it might bite.
+
+"That's worse than everyone," she said.
+
+"It's dandelions in the rain," said Clary. "Everybody's worse than everyone this year."
+
+That was the thing about that June. Everybody's numbers were bad. They came in from the whole ledger, ninety-odd hives in valleys near and far, and they were small and they stayed small. The meadow at the end of the summer week was going to be a field of twos and threes. Some of the younger hives, ones that had only joined in the last few summers, sent their pages with notes in the margin. WE DON'T NORMALLY DO THIS BADLY. THIS ISN'T OUR REAL NUMBER. And one, from a hive on the moor, said: COULD WE SKIP THIS YEAR?
+
+Clary read that one out at the evening meeting in the ledger house, where the counters gathered once a week to go over the pages.
+
+"Could we?" said someone. "Skip it? Just this once? Nobody's going to learn anything from a page of twos."
+
+"We learn that it was a page of twos," said Pim.
+
+"But it's not what the hives can do."
+
+"It's what they did," said Pim. "In a cold June. With no clover." She tapped the table with one foreleg. "Every week of a run goes on the page. Including bad ones. That rule went all the way to the Far Valley once and came back with half of it missing, and it was a very bad summer for everyone until we found the other half."
+
+Linnet, who was down from Highfold again, nodded. She had been there. She was the only bee in the room who had.
+
+"And besides," said Linnet, "it isn't nothing. You think it's nothing because you're used to clover. Come up to Highfold some year. Most of our weeks look like this. We've got shelves of them." She smiled. "They're the most useful pages we have. When we want to know what a cold year does, we look at a cold year."
+
+So they did not skip it. Clary sent a note back to the moor hive, and to all the others that had asked. It said: PLEASE SEND EVERY WEEK. A COLD JUNE IS A REAL JUNE. WRITE DOWN WHAT YOU SEE. And Pat added a label at the bottom, without being asked, which said: THE LEDGER IS NOT EMBARRASSED.
+
+The clover came in the second week of July.
+
+It came all at once, the way late things do, as if it was trying to make up for lost time. One morning the sheep field was green. The next morning there were white heads all along the fence line, and the morning after that the whole field smelled of it, and every forager in Cobb Hollow was out before the dew had gone, and Moss's fence-post class had to be cancelled because nobody could hear anything over the noise of the bees.
+
+The pages changed overnight. Fives. Sixes. Cobb Hollow came in at six and a half for the first clover week, which was close to its old number on the door, and Clary looked at it and felt something in her chest go loose that she had not known was tight.
+
+At the end of the summer, when the pages went out on the meadow in rows, the cold weeks went down too. All of them. There were so many that they had to put them on a separate part of the meadow, along the river, in their own long rows, and the bees who walked along them went quiet in the way bees do when they are looking at something they did not expect to be interesting.
+
+Because it was interesting. You could see it, laid out like that. Which hives had found other flowers. Which ones had gone down to almost nothing and which had held on. The church tower with its phacelia, holding steady. Hilltop, which had been late and cold for so many years that it hardly seemed to notice. The moor hive, which had found a patch of gorse nobody knew about and had written it down in a page full of crossings-out and corrections, and was, in its own small way, very proud.
+
+Clary walked the rows with Ilse, who had come over from the beech for the meadow days.
+
+"Where's yours?" said Clary.
+
+Ilse showed her. There it was, in the cold row with everybody else's. Two and a quarter. And above it, crossed out with one line, so you could still read it: the nine. And next to the nine, in Ilse's own hand, the note about the windowsill and the sugar water.
+
+A pair of young bees from a hive Clary didn't know had stopped in front of it. They were reading the note.
+
+"A kettle," said one of them. "She measured on a kettle."
+
+"A windowsill," said Ilse, behind them. "Over a kettle."
+
+They turned round. They looked embarrassed. Ilse did not.
+
+"Check yours," she said. "Before somebody else has to."
+
+On the way home, Pat stopped at the ledger house and took down the label on the cold-year shelf, and put a new one in its place. It said: THE YEAR THE CLOVER CAME LATE. EVERY WEEK INCLUDED. THE KETTLE IS ON PAGE 31.
+
+## Chapter 80: The Scratch
+
+The fourth tale is the one about Pat's tray, and it begins on an ordinary wet morning in the autumn after the late clover, on the river path, when a jackdaw dropped a snail.
+
+It was not dropped at Pat. Jackdaws do not do anything at anyone. It was dropped, as far as anybody could tell later, because the jackdaw was trying to crack it open on the flat stones of the path and missed, and Pat happened to be rolling underneath with the tray on its back, carrying three cups of ivy honey from Millrace up to the ledger house for weighing.
+
+The snail hit the tray, bounced off, and fell into the river. The jackdaw said something rude and flew away. Pat stopped.
+
+Clary was flying along above the path when it happened, and she saw the whole thing, and at first she thought it was fine. The cups were all right. The lids had held. The snail had gone. Pat was not dented, or not any more than usual.
+
+Then Pat turned its lens round, very slowly, to look at its own tray, and stayed like that, without moving, for much longer than she had ever seen it stay still.
+
+She landed on the path.
+
+"Pat?"
+
+Across the tray, from the rim nearly to the middle, there was a scratch. It was not deep. It was thin and bright and a little crooked, the way a scratch is when a snail shell hits polished tin at the wrong angle. In the gray morning you could hardly see it at all. But Pat had seen it. Pat saw everything on the tray. Pat had been polishing that tray for longer than anyone alive could remember.
+
+"It is scratched," said Pat.
+
+"It's only a little one."
+
+"It goes from the rim to the middle," said Pat. Its antennae had gone down. Clary had seen them flat before, in the wind and in the rain and on the footbridge. She had never seen them like this. They looked as if they had forgotten how to go up. "Forty-one grass widths. I measured it already. Before you landed."
+
+"It doesn't matter. The cups are fine."
+
+"The cups are fine," said Pat. It said it carefully, as if it was reading a label. Then it rolled on to the ledger house, much more slowly than it had been going, and put the Millrace cups on the shelf for weighing, and did not say anything else for the rest of the morning.
+
+By noon it had polished the tray four times. The scratch was still there. If anything it was brighter, because the tin around it was shinier now, and the sun, when it came out, caught the line of it and made it glitter.
+
+By evening, the whole meadow knew.
+
+Moss came. Linnet, who was visiting again, came. Ilse came from the beech. Old Pim came out of the back room of the ledger house where she spent most of her days now, and stood in the doorway with her forelegs folded, and looked at Pat, who was sitting very still in front of the shelf with the tray tilted toward the window, staring at it.
+
+"It is all right," said Pat, before anybody could say anything. "It is only a scratch. It does not affect the cups."
+
+"Then why are you looking at it like that?" said Pim.
+
+Pat did not answer for a while.
+
+"Because it is not supposed to be there," it said at last. "Everything on the tray is labeled. Everything on the tray is supposed to be there. That is the whole point of a tray." The lens whirred, in and out. "I do not have a label for it."
+
+"Then make one," said Moss.
+
+"I have tried," said Pat. It pushed a small square of bark across the floor. On it, in Pat's tiny careful scratches, was the word SCRATCH, and then the word was crossed out, and under it the word DAMAGE, and that was crossed out too, and under that, nothing at all.
+
+Nobody knew what to say. It was a strange thing, Clary thought, to watch Pat not know what to label something. Pat had labeled the rabbit hole and the heron and a margarine it was still looking into after many summers. Pat had labeled Bramwell's cup and Tamsin's guide. It had never in her whole life run out of words.
+
+"Is there anything that would fix it?" she asked.
+
+Pat thought about this.
+
+"There was a cloth," it said. "In the kitchen. A long time ago. With a paste. It made scratches go away, or nearly away. I do not have the cloth. I do not have the paste." The antennae bobbed once, very small. "I do not know what the paste was made of. It was in a tin. The tin had a label."
+
+"What did the label say?"
+
+"I do not remember," said Pat, and it was the saddest thing Clary had ever heard it say.
+
+Pim unfolded her forelegs.
+
+"Well," she said. "Then we'll have to find out what works. The way we find out anything." She looked round at all of them. "Somebody fetch a strip of bark. We'll need a page."
+
+## Chapter 81: The Polishing Quest
+
+The page went up on the slate outside the ledger house the next morning. Pim dictated it and Moss wrote it, because Moss had the neatest scratches of anyone left on the meadow except Pat, and Pat was not in a state to write.
+
+It said: WANTED: ANYTHING THAT TAKES A SCRATCH OUT OF TIN. ANY HIVE. BRING A SAMPLE. EVERY TRY GOES ON THE PAGE, INCLUDING THE ONES THAT DON'T WORK.
+
+Underneath, smaller, Moss had added on her own: TRIED ON A SPARE BIT OF TIN FIRST. NOT ON PAT.
+
+"Where are we going to get spare tin?" said Clary.
+
+That turned out to be the first part of the quest, and it was Sorrel who solved it, because Sorrel had flown over more of the valley than anyone and remembered all of it. "There's an old can," she said, "in the ditch below Hilltop, by the wall. It's been there for years. A sheep kicked it down from the lane. It's rusty on one side but the other side's still bright."
+
+So the first trip was to Hilltop, and Pat insisted on coming, though nobody could have stopped it. It rolled up the sheep path and through the gap and up through the gorse, a thousand and eight turns, with Clary and Sorrel flying beside it, and when they reached the wall it went down into the ditch, very carefully, and looked at the can for a long time.
+
+"It is not the same tin," it said. "But it is close."
+
+The builders from Cobb Hollow cut the bright side of the can into squares. It took them most of a day and they complained about it the whole time, but they did it, and by evening there were twelve little tin squares on the table in the ledger house, each one labeled with a number. Pat labeled them. It did it slowly. But it did it, and Clary thought that was a good sign.
+
+Then Moss took a thorn and made a scratch on every square, as near as she could to the one on the tray. Forty-one grass widths. From the edge nearly to the middle. A little crooked. Pat watched her do it with its lens very still.
+
+"That one is too straight," it said, about square four.
+
+Moss made it more crooked.
+
+Then the tries began, and they went on for a week and a half, and the page got very long.
+
+Cobb Hollow tried beeswax first, because beeswax was what they had. A thin layer of it, warmed in the sun and rubbed in with a petal. It filled the scratch nicely, and for an hour you could hardly see it. Then the wax went cloudy, and the scratch was still under it, and the square looked worse than before. Moss wrote: BEESWAX. FILLS IT. CLOUDS OVER. NO.
+
+Gorse Bank sent propolis, which Pim said she had expected to be a disaster and was. It was sticky and brown and it made square seven look as if someone had dropped toffee on it. PROPOLIS. NO. VERY NO.
+
+The church tower sent a pinch of the dust from the old bell, which was a strange gray powder that Wren's granddaughter said the ringers used for something, nobody knew what. It did nothing at all. BELL DUST. NOTHING HAPPENED. The Stoneleigh delegate tried rubbing with lime leaves. Linnet, before she went home, tried a sprig of heather from Highfold, dried and crushed, and it made a sort of fine green paste that took off a little of the shine around the scratch, but not the scratch. HEATHER PASTE. TAKES OFF THE WRONG BIT.
+
+Vesk sent a page. It came in on foot, carried by a young wasp who put it down on the visitor's stone and walked away again very fast. It said: WASPS SMOOTH PAPER WITH THEIR MOUTHPARTS AND A LITTLE WATER. WE DON'T KNOW ABOUT TIN. BUT YOU COULD TRY GOING SLOWLY. Clary tried it, with a damp moss pad and a great deal of patience, on square nine. It made the scratch a tiny bit softer at the edges. GOING SLOWLY. A TINY BIT. KEEP.
+
+By the end of the week there were ten squares that had been tried and nine that had failed and one that said A TINY BIT. Pat looked at the page every evening. It did not say much. But its antennae had started to come up again, a little, at the tips.
+
+"Why are you looking at the page," Moss asked it one evening, "and not at the tray?"
+
+Pat considered this.
+
+"Because the page is going somewhere," it said.
+
+It was Ilse who found the answer, in the end, and she found it at Millrace.
+
+She had gone down to the weir to fetch a page, and she came back in the late afternoon with a smooth gray stone the size of a pea held carefully in her forelegs. It was very smooth. It was so smooth it looked wet when it was dry.
+
+"From the bottom of the weir," she said. "Where the water comes down. The Millrace bees say everything at the bottom of the weir is smooth like this. They paint the slate with a brush made of these. They rub the stones on it before they paint, to get the bumps off." She put it on the table. "I thought, if it takes the bumps off a slate."
+
+They tried it on square eleven. Clary held the square and Ilse rubbed, very slowly, with a drop of river water, the way Vesk had said, round and round along the line of the scratch. It took the whole of the evening. Pat sat beside them with its lens up close and did not say anything at all. When the light was going, Ilse stopped and wiped the square with a petal and held it up to the window.
+
+The scratch was still there. You could see it if you looked. But it was not bright anymore. It was a soft gray line, the same color as the tin around it, the way an old path is the same color as the field.
+
+"Weir stone," said Moss, writing. "Water. Going slowly. Takes the shine out of the scratch. Scratch still readable."
+
+Pat looked at the square for a long time.
+
+"Still readable," it said.
+
+"Do you want us to try it on the tray?" said Clary.
+
+"Not you," said Pat. "Not anyone. Me."
+
+It took Pat four evenings. It would not let anyone help, though it let them watch. It did it with the weir stone held in the very tip of one antenna and a drop of river water on the tray, round and round along the forty-one grass widths, so slowly that you had to look twice to see it move. On the fourth evening it stopped, and polished the whole tray once with its cloth, and tilted it toward the window.
+
+The scratch was there. It always would be. It was a soft gray line from the rim nearly to the middle, a little crooked, and if you knew where it was you could find it, and if you didn't, you might not.
+
+Pat looked at it for a while. Then it made a label.
+
+It was very small. It went right on the rim of the tray, beside where the scratch began. Clary had to get her face nearly onto the tin to read it.
+
+It said: SCRATCH. JACKDAW, SNAIL, RIVER PATH. REPAIRED WITH WEIR STONE. STILL READABLE. SEE PAGE.
+
+"You found a label for it," said Clary.
+
+"I found it on the page," said Pat. "Where it always is." It made the kettle noise, quietly, the first time in nearly two weeks. "Tamsin would have crossed it out with one line. I cannot cross out tin. But this is close."
+
+The page went on the shelf in the ledger house, next to the guide. Eleven squares of tin, ten that did not work, one that did, every try written down. On the front, Moss had written THE TRAY, and under it Pat had stuck a label: ALL TRIES INCLUDED.
+
+## Chapter 82: The Hive That Counts by Smell
+
+The fifth tale is about a hive that measured honey with its nose.
+
+They came from a walled garden two valleys to the east, where somebody grew herbs in rows: lavender and rosemary and thyme and a great deal of mint that had got out of its row and was busy taking over the paths. The hive was in a straw skep under an old pear tree in the corner, and the bees called it Pearwall, and they had joined the ledger the summer after the clover came late.
+
+Their pages were the strangest pages anyone had ever seen.
+
+"Lavender, strong," Clary read out, at the evening meeting. "Thyme, middling. Mint, very strong, too strong, the mint is a problem." She turned the page over. "That's it. That's the whole number."
+
+"That's not a number," said somebody.
+
+"No," said Clary. "But it's what they've got." She looked up at the Pearwall counter, who had brought the page herself and was standing by the door. She was a neat, quiet bee called Bellis, and she smelled very faintly of rosemary all the time, even indoors.
+
+"We don't weigh," said Bellis. "We never have. We smell the comb. The old bees taught us. If it smells strong, it's full. If it smells thin, it isn't. Our nurses can tell the difference between a comb that's three-quarters full and a comb that's all the way full, just by putting their antennae on it." She paused. "We know your rules. We know it's supposed to be weighed. We just don't know how to turn what we know into a number you'd believe."
+
+"Can you show us?" said Clary.
+
+So Bellis did. She brought two cups of lavender honey from Pearwall the next morning, on Pat's tray, labeled LAVENDER (A) and LAVENDER (B), and asked Clary to smell them.
+
+Clary smelled them. They smelled of lavender. Both of them. She said so.
+
+"A is fuller," said Bellis. "The comb it came from was riper. You can't tell?"
+
+"No," said Clary.
+
+Moss tried. Ilse tried. Sorrel, who happened to be down from Hilltop, tried, and said they both smelled of a garden she had never been to and would like to visit. Nobody could tell.
+
+Then they weighed them, on the sycamore scale, the way they would weigh anything. Cup A was heavier. A good deal heavier, for a cup that size.
+
+"So you're right," said Clary.
+
+"We're right," said Bellis. "But you can't check it."
+
+That was the problem, and it sat in the middle of the ledger house like a stone in a shoe, and nobody could get it out.
+
+Pim came in from the back room on the third evening. She sat at the end of the table and looked at the Pearwall page for a long time, and at Bellis, and at the two cups, which were still on the shelf.
+
+"Rule fifteen," she said. "If another hive can't rerun it, it doesn't count."
+
+"I know," said Bellis.
+
+"But it doesn't say how you have to rerun it," said Pim. "It says another hive has to be able to. That's different." She tapped the page. "Your nurses can smell full and not full. Can a nurse from another hive learn it?"
+
+Bellis thought. "I don't know. Nobody's ever asked to."
+
+"Then that's the measurement," said Pim. "Not the smell. Whether the smell can be taught."
+
+It became, that autumn, the strangest class Moss ever ran on the stump. Bellis came every morning with a row of cups from Pearwall, and Pat weighed every cup before the class began and wrote the weight on the bottom where no one could see it. Then the young counters came, from every hive that would send one, and smelled.
+
+They were very bad at it, at first. They said everything smelled of lavender. One of them said everything smelled of Pat. Bellis was patient. She taught them to put their antennae on the rim of the cup, not over the middle. She taught them to wait for the second breath, because the first one was always just the warm air. She taught them that the mint was always too strong and to leave it till last.
+
+And they got better.
+
+Not all of them. Not quickly. But by the end of the third week, five of the young counters could pick the heavier of two cups by smell more often than not, and two of them could do it nine times out of ten, and when Pat turned the cups over and read out the weights, the room went quiet in the way it did when something real had happened.
+
+"Five out of twelve," Moss wrote on the page. "Learned to smell full. Two out of twelve, nine times out of ten. Seven out of twelve, could not learn, said lavender every time."
+
+"Write the seven too," said Bellis.
+
+"I am writing the seven."
+
+Pearwall got its own line in the ledger that winter. It sat under the forage line and above the number, in a box of its own, and it said: SMELLED BY PEARWALL NURSES. CHECKED BY SCALE. Then, below it, the weight, from the sycamore scale. And then, in a second box, the one that mattered most to Bellis: SMELL RERUN BY OTHER HIVES: 2 OF 12 COUNTERS, 9 IN 10. SEE CLASS PAGE.
+
+Pat had trouble with Pearwall at first. It could not smell. It had no nose, and no antennae that worked that way, and when Bellis asked it what it thought of the lavender, it said only, "It is labeled lavender. I believe the label." But on the last morning of the class, it did something nobody expected. It rolled up to Bellis with a new cup on its tray, empty, clean, and held it out.
+
+The label said: CUP 1 (EMPTY) (CLEAN). FOR WHAT PAT CANNOT MEASURE.
+
+"What's it for?" said Bellis.
+
+"For the things you know that I cannot check," said Pat. "I would like to keep track of them. So I remember they are there."
+
+Bellis took the cup and turned it round in her forelegs. "What will you put in it?"
+
+"Nothing," said Pat. "It stays empty. That is the point. When a bee tells me she knows something I cannot measure, I will look at the cup, and remember that the scale is not the only way to be right." The lens whirred. "And then I will ask how she could teach it to somebody else. Because that is the part I can write down."
+
+Bellis laughed, the first time anyone on the meadow had heard her laugh, and it turned out to be a surprisingly loud laugh for such a quiet bee.
+
+She took the cup home to Pearwall. The next summer, when the Pearwall page came in, there was a new line at the bottom, under the smell boxes, in Bellis's neat small scratches. It said: CUP FOR WHAT PAT CANNOT MEASURE IS ON THE SHELF IN THE SKEP. STILL EMPTY. STILL CLEAN. THREE MORE NURSES LEARNED TO SMELL FULL FROM A BEE WHO LEARNED IT ON THE STUMP. SO IT CAN BE TAUGHT BOTH WAYS.
+
+Pat read it twice and then made a label for the bottom of the page, the smallest label it had made that year. It said: BOTH WAYS. CHECKED.
+
+## Chapter 83: Counting by Moonlight
+
+The sixth tale is about a night count, and it happened the following June, in the week of the summer measurement, the week after the full moon.
+
+It began with Moss, as a lot of things did by then, asking why.
+
+"Why do we count the workers in the morning?" she said.
+
+It was the evening before the measurement week, and the counters were in the ledger house going over the rules one more time, the way they did every year. The rules for the week were on the wall in big scratches, and one of them said: WORKERS AND DRONES BOTH COUNTED, SEPARATELY. Everyone knew how that was done. You sat on the landing board at dawn with a strip of bark and counted the foragers going out, one scratch per bee, and the drones in a separate column.
+
+"Because that's when they leave," said Clary.
+
+"But they don't all leave at dawn," said Moss. "Some go out at dawn. Some go out when the dew's off. The old ones go out late because their wings are stiff. And then some of the early ones come back with a load and go out again, and you count them twice." She held up a strip of bark from last year's Cobb Hollow count. "I've been looking at this. I think we've been counting about a fifth of our foragers twice. Maybe more."
+
+Clary took the strip and looked at it. It was her own. She had kept it carefully, and she had thought it was right.
+
+"How do you know?"
+
+"I don't," said Moss. "That's the trouble. I can't check it. Nobody can. They're all moving."
+
+Pim was in the corner. She was very old by then, older than any bee on the meadow, and she did not come out of the back room often, but she came out for the measurement week every year. She had been listening.
+
+"When are they all still?" she said.
+
+Nobody said anything for a moment.
+
+"At night," said Moss.
+
+"At night," said Pim. "Every forager in the hive is home at night. Nobody flies after dark." She folded her forelegs. "Count them then."
+
+"It's dark," said Clary. "You can't see to count."
+
+"This week there's a moon," said Pim. "That's why we measure this week. You all know that." She looked at the window, where the evening was going blue. "It was a good enough light for Tamsin to see by, the first year. It ought to be good enough for you."
+
+So that was the plan, and it was a strange one, and everyone at Cobb Hollow had an opinion about it. Bees do not like being looked at in the dark. The guards said it would upset the brood. The nurses said it would upset the guards. Ottoline's grand-niece, who was on the council now and had her great-aunt's way of looking at you as if you were a wasp she was considering, said it was the silliest thing she had ever heard and that she would help.
+
+They could not count inside the oak. There was no light in there at all. But on a warm night in June, a lot of the foragers slept out on the comb face near the entrance, packed close, and the rest were in clumps along the inside of the trunk, where the moon came through the doorway in a long pale stripe.
+
+"If we count the ones in the stripe," said Moss, "and then everybody shuffles round so a different lot are in the stripe, and we count again, and so on."
+
+"They'll get counted twice," said Clary.
+
+"Not if they move one way," said Moss. "Like the river. In at one end, out at the other."
+
+"How do we know where the stripe begins and ends?"
+
+That was the part nobody could solve. The moonlight came in through the door in a soft, fuzzy patch, wider at the bottom and fading out at the edges, and there was no line you could point at and say, here, every bee past this has been counted. They tried a twig across the floor. It rolled. They tried a line of pollen. Somebody walked through it. They tried Ottoline's grand-niece standing at the edge with her forelegs out, which worked until she fell asleep.
+
+On the second night, Pat came up the sheep path with the tray on its back, as it did every evening, and rolled to the foot of the oak, and stopped, because there were nine counters sitting on the landing board in the dark looking defeated.
+
+"What are you doing?" it asked.
+
+"Trying to count in the moonlight," said Clary. "We need a line. Something every bee can see, so the counters know where the edge is."
+
+Pat looked up at the doorway for a while. Then its lens turned to the moon, which was low and very bright over the sheep field. Then it turned down, to its own tray, which it had polished that afternoon, as it polished it every afternoon, and which was catching the moon now and throwing a small round patch of light up onto the bark of the oak.
+
+The patch had a line across it. A soft gray line, from the edge nearly to the middle, a little crooked.
+
+"Oh," said Moss.
+
+Pat did not say anything. It rolled forward, very slowly, and tilted the tray, a little more, and a little more, until the round patch of reflected moonlight went up the bark, over the landing board, and in through the doorway of Cobb Hollow, and lay on the comb face inside, bright and steady. And across the middle of it lay the shadow of the scratch, thin and gray, like a line drawn with a thorn.
+
+"There," said Pat. "That is the line."
+
+They counted all night.
+
+It went like this. Clary sat on one side of the line and Moss on the other, inside the doorway, on the comb face, with the moonlight from the tray between them. Pat stayed outside on the grass, perfectly still, holding the tray at the angle, adjusting it a hair's width at a time as the moon moved across the sky. Every so often it said, very quietly, "moving the tray," and the two counters waited while the patch crept along the comb, and then went on.
+
+The foragers had been told what was happening, and most of them were too sleepy to mind. Ottoline's grand-niece went along the inside of the trunk and woke them gently, a clump at a time, and asked them to walk, one by one, across the line in the light. They shuffled across, yawning, and Clary scratched a mark for every one, and Moss scratched a mark for every one on the other side, and then they shuffled off into the dark and went back to sleep somewhere else.
+
+Twice somebody tried to come back across to their old spot. Moss turned them round.
+
+The drones were the worst. They did not want to get up at all. One of them asked if he could be counted lying down. Clary said yes, and put him in the drone column, and in the Anything odd line wrote: ONE DRONE COUNTED LYING DOWN. DID NOT WAKE.
+
+The moon went down behind the ridge a little before dawn, and the patch of light faded off the comb, and Pat lowered the tray at last and made a very small kettle noise, the sound of a robot whose antennae had been held at one angle for six hours.
+
+"Four thousand, one hundred and twelve," said Clary, reading her strip.
+
+"Four thousand, one hundred and nine," said Moss.
+
+"Within a quarter," said Pat.
+
+"Within a lot less than a quarter," said Clary. She looked at last year's morning strip. It said five thousand and twenty. She looked at it for a long while, as the light came up gray and the first foragers began to stir on the comb behind her.
+
+"We've been counting about a fifth twice," she said. "Moss was right."
+
+She crossed it out. One line. So you could still read it. And underneath, in the small careful scratches she had learned on the stump from bees who had learned them from Tamsin, she wrote: MORNING COUNT DOUBLE-COUNTS RETURNING FORAGERS. NIGHT COUNT BY MOONLIGHT, LINE FROM PAT'S TRAY. SEE NEW METHOD. ASKED TO RERUN.
+
+It was rerun the next night, by Gorse Bank, with Pim watching from the landing board wrapped in a leaf, because she had insisted on coming and nobody had been able to stop her. Pat brought the tray. The scratch made the line. Gorse Bank's counters came out within six bees of Clary and Moss.
+
+When it was done, Pim stayed on the landing board for a while, in the gray before dawn, looking at Pat, who was polishing the tray.
+
+"That scratch," she said. "Made by a jackdaw and a snail."
+
+"Yes," said Pat.
+
+"Best line we've ever had," said Pim.
+
+Pat did not answer straight away. Then it made a new label, very small, and put it on the rim, under the old one, so they sat together like two lines of the same page.
+
+It said: ALSO USED FOR COUNTING. SEE NIGHT METHOD.
+
+## Chapter 84: Rerun Day
+
+The last of the tales in this part of the ledger is not really about one bee, or one hive. It is about the day the meadow started keeping a festival, and it began, the way Pim said things often began, with somebody being annoyed.
+
+The somebody was the Stoneleigh delegate, and what she was annoyed about was that nobody ever reran Stoneleigh.
+
+"Every hive in the valley gets checked by somebody," she said, at the meeting in the ledger house the autumn after the night count. "Every summer. The church tower checks the allotments. Gorse Bank checks Cobb Hollow. Millrace checks the moor. Nobody checks us. We're on the wall by the lane, and it's a long way round, and everybody's always busy." She folded her forelegs. "Our numbers are fine. We know they're fine. But nobody's looked at them in four summers. That's not how it's supposed to work."
+
+Pim looked up from the corner.
+
+"She's right," she said. "Rule fifteen doesn't say rerun the ones that are easy to get to."
+
+That was how it started. Clary and Moss spent the winter going through every page in the ledger house, shelf by shelf, with Pat sorting cups beside them, and they made a list. Every measurement that had been taken and not yet rerun by another hive. Every new method, like Sorrel's map rows and the Pearwall smell boxes and the night count, that had only been checked once or twice. Every page that said ASKED TO RERUN at the bottom, where nobody had ever got round to it.
+
+It was a long list. It took up four strips of lime bark. Pat stitched them together with spider silk and labeled the front: NOT YET RERUN. EVERYTHING INCLUDED.
+
+"That's a lot of work," said Moss, looking at it.
+
+"It's a lot of work for one hive," said Clary. "It's not much for ninety."
+
+So in the spring, on the big slate outside the ledger house, Moss wrote a notice. It said: RERUN DAY. FIRST CLEAR DAY AFTER THE CLOVER COMES. EVERY HIVE PICKS ONE LINE FROM THE LIST THAT ISN'T THEIRS AND RERUNS IT. BRING YOUR RESULTS TO THE MEADOW. ALL RESULTS INCLUDED, ESPECIALLY THE ONES THAT DON'T MATCH.
+
+The clover came on time that year, which everyone took as a good sign, though Pim said the clover did not know about the festival and they should stop giving it credit.
+
+On the first clear day after, the meadow by the river filled up before the dew was off.
+
+They came from everywhere. Bees from the valley and bees from the next valley over, and bees from the moor and the salt marsh, and a bee from the hive in the lighthouse, who had flown in with a strong wind behind her and was going to have a very bad time going home. Linnet came down from Highfold with three young counters, all of them wrapped in extra wax against the cold on the tops, all of them shedding it the moment they got into the sun. Sorrel came down from Hilltop with her map rows on a strip of bark. Bellis came from Pearwall with a row of cups that smelled faintly of rosemary. Ilse came from the beech. And Vesk came, on foot, along the far side of the hedge, with two other wasps behind her, and sat on a stone at the very edge of the meadow, where the guards could see her the whole time.
+
+Every hive had picked a line from the list. Clary had pinned the whole thing up on the slate the week before, and the hives had come and chosen, one by one, and scratched their names beside what they'd take. Cobb Hollow took Stoneleigh's lime trees, because it seemed only fair. The church tower took the night count, and went home with instructions and a promise of the tray on loan. Millrace took a page from the salt marsh that had been sitting on a shelf for three summers with ASKED TO RERUN on the bottom and nobody to do it. Gorse Bank took the moor hive's gorse. The beech took Pearwall's lavender and spent the whole of the spring trying to learn to smell full, and wrote down every try.
+
+Hilltop took Sorrel's map. Sorrel had asked them to. "I'm the one who made the map," she said. "Somebody else should fly it."
+
+And all day long the results came in.
+
+They laid them on the meadow in rows, the way they did with the summer pages, each one next to the line it had rerun, so you could walk along and see both. Most of them matched. Within a quarter. Some of them matched very nearly. Stoneleigh's lime came in within an eighth, and the Stoneleigh delegate stood in front of it with her forelegs folded and an expression of enormous satisfaction, as if she had personally grown the trees.
+
+Some of them did not match.
+
+Those went in a separate row, at the end, by the river. Clary had made a sign for it. It said: DIDN'T MATCH. YET. There were nine of them. Bees walked along that row more slowly than any of the others. They stopped and read the notes. Somebody had measured on a different week. Somebody had found a patch of flowers the first counter had missed. One line from the salt marsh came in a whole half different, and when the Millrace counters and the salt marsh counter sat down on the grass together with both pages, they found that the salt marsh had been weighing on a scale with a cracked arm for three summers, and nobody had noticed, because nobody had looked.
+
+The salt marsh counter crossed it out on the spot. One line. You could still read it. She wrote underneath: SCALE ARM CRACKED. FOUND ON RERUN DAY BY MILLRACE. THANK YOU. And somebody near her clapped, very quietly, with two forelegs, and then a few more did, and then a lot more.
+
+"Is that a good thing?" a young bee asked Clary. She was from Cobb Hollow, on her nineteenth day as a worker, and she had come down to the meadow because everyone else had. "That theirs was wrong?"
+
+"It's a good thing they found out," said Clary.
+
+"But it makes them look bad."
+
+"It makes them look checked," said Clary. "That's better. Ask anyone who's been checked."
+
+In the middle of the afternoon, Vesk got up from her stone at the edge of the meadow and walked, slowly, all six legs where everyone could see them, along the row of results to the one that said WASP NEST, HAWTHORN BANK. It had been rerun that morning by a young counter from the church tower, standing on the hawthorn root with a grass stalk cut to one wheel-turn, while Vesk's nest stayed in. Within a quarter. The note at the bottom said: WASP SAID THANK YOU AGAIN.
+
+Vesk read it twice. Then she went back to her stone.
+
+At the very end of the day, when the sun was going down orange behind the oak and the long rows of bark were turning gold on the grass, Pat rolled out into the middle of the meadow.
+
+It had the tray on its back. It had polished it that morning, as it always did. The soft gray line of the scratch caught the evening light, and the two tiny labels on the rim beside it were still there, one above the other. On the tray there was a row of new cups, and every one had a label.
+
+Pat went along the rows. At every result, it stopped, and took a cup from the tray, and put it down beside the bark. The labels were all different. Clary followed behind and read them.
+
+RERUN BY COBB HOLLOW. MATCHED.
+
+RERUN BY MILLRACE. DIDN'T MATCH. FOUND WHY.
+
+RERUN BY HILLTOP. MATCHED. SMALL BEES TIRED.
+
+RERUN BY THE BEECH. LEARNED TO SMELL FULL. 3 IN 10. STILL TRYING.
+
+When it got to the end, by the river, after the last of the nine that hadn't matched, it had one cup left. Pat looked at it for a while. Then it rolled back up the meadow, past all the rows, to the stump, and put the last cup on the flat part of the stump where the morning class learned their fence posts, and Clary landed beside it and read the label.
+
+It said: CUP 1 (EMPTY) (CLEAN). FOR NEXT YEAR. START WITH THE LIST.
+
+"Next year?" said Clary.
+
+"Every year," said Pat. "I have written it on the slate already. Moss helped." The antennae bobbed. "There will always be something nobody has checked. I would like there to be a day for it."
+
+Clary looked out at the meadow. At the rows going gold, and the bees walking along them in twos and threes, reading, and the long row by the river where the ones that hadn't matched were, and the wasps on their stone at the edge, and Pim, very small, at the door of the ledger house with a leaf round her shoulders, watching all of it with her forelegs folded.
+
+"Tamsin would have liked this," Clary said.
+
+"Tamsin would have counted it," said Pat. "Then she would have liked it."
+
+It made the kettle noise, softly, and turned the empty cup a little on the stump so the label faced the meadow, where anyone who came by could read it. Then it rolled down to the first row and began, very neatly, to check its own labels against the pages, one by one, in case any of them were wrong.
+## Chapter 85: Book Eight, Teasel Under the Dock Leaf
+
+Teasel had been a counter for eleven days when she decided she had ruined the ledger.
+
+She did not decide it all at once. It came on slowly, the way a cold comes on, starting with a small itch at the back of her thinking on Tuesday evening and growing, by Wednesday lunchtime, into the certain knowledge that she had done something terrible and that ninety-one hives were about to find out.
+
+It began with a comb from the allotments.
+
+The allotment hive lived in an old compost bin at the end of the vegetable plots, and it sent a comb down to the stump every week to be weighed by a counter from another hive. That was the rule, and had been for longer than Teasel had been alive: nobody weighs their own honey. On Tuesday the counter whose turn it was had a cold in her wings, so Clary sent Teasel instead.
+
+"It's a clover week," Clary had said. "Clover, a bit of bean, nothing odd. Weigh it on the checked scale, write it on the page, sign it, bring the dab back for the shelf. You've done thirty of these in school."
+
+"In school they were practice combs."
+
+"This is a comb," said Clary. "It's the same shape. It doesn't know it's not practice."
+
+So Teasel had flown up to the compost bin with a fresh page and a sealed cup from Pat's tray, and the allotment bees had shown her the comb with the oak leaf in the corner, and she had fanned it for an hour by the rule, and weighed it on the scale the allotments kept on their lid, which had been checked against two others that spring and had a label to say so.
+
+The scale said five and a half. She was nearly sure it said five and a half.
+
+She wrote five and a half on the page. She wrote the forage line and the weather box and her name, Teasel, Cobb Hollow, by rule thirty-three. She took a dab of honey for the sealed cup. Then she flew home along the fence, counting the posts under her breath out of habit, and put the page in the basket by the ledger house door where the new pages went, and went to bed.
+
+The itch started while she was falling asleep.
+
+It was a picture, more than a thought. The little sycamore seed on its twig, dipping and settling. The marks on the post behind it. And a leaf. There had been a leaf blowing across the lid of the compost bin while she was reading the marks, and for a moment it had come between her and the scale, and then it had blown away, and she had looked again and seen five and a half.
+
+Had the seed still been moving when she looked again? Had she read it as it settled, or before?
+
+She lay awake in the cell for a long time going over it.
+
+By morning she had decided that it had probably been five. Or possibly six. By lunch she had decided it could have been anything, and that she had written a number on a page in the open ledger that might be wrong, with her name next to it, and that by now the page would have been copied.
+
+That was the part that made her feel faint. Pages in the ledger house were copied twice. One copy went back to the hive that had made the honey, so they had their own record. One went into the copy room, in case anything happened to the first. And on Wednesdays, the page clerks from Gorse Bank and Millrace came down to copy the week's new pages for their own shelves, so that the whole ledger was in three places, and nobody could say it had been tidied up behind their backs.
+
+It was Wednesday.
+
+Teasel went and sat behind the stump, in the dock leaves, where nobody could see her, and tried to work out how many places her number was by now.
+
+"One page," she said quietly, counting on her legs. "The allotment copy. The copy room. Gorse Bank. Millrace." She stopped. "And Pat."
+
+Pat labeled every sealed cup that came back from a weighing, and Pat's labels said what the counter had written. So the number was on a cup as well. On the shelf. With a label.
+
+Five places, then. Possibly six, if Millrace had painted it on the slate already, which they sometimes did with good weeks, because Millrace liked painting.
+
+She put her head down on a dock leaf.
+
+It was there, an hour later, that Pat found her, because Pat found everything eventually. It had been going round the stump on its morning rounds, with the tray polished and the cups in their rows, and it stopped at the edge of the dock leaves and swiveled its lens down at her.
+
+"You are under a leaf," said Pat.
+
+"Yes."
+
+"Are you counting something under there?"
+
+"No."
+
+Pat considered this. Its antennae bobbed. "Most bees under leaves are counting something. Beetles, mostly. Or raindrops." The lens whirred. "If you are not counting anything, then you are hiding. I can make a label for it, if you like. HIDING (TEASEL). Then if anybody asks where you are, I can tell them."
+
+"Please don't."
+
+"All right," said Pat. It did not move. It waited the way Pat waited, which was completely, as if it had nowhere else in the world to be. After a while it made a small kettle noise, low and patient, and the noise was so ordinary and so warm that Teasel found she had started talking before she had meant to.
+
+She told Pat about the leaf, and the seed, and the five and a half, and the five places, possibly six.
+
+Pat listened to all of it without interrupting. When she had finished it said, "Is the dab on my shelf?"
+
+"Yes. It's sealed. I sealed it myself."
+
+"Then the honey is still there," said Pat. "The honey does not know what you wrote. It weighs what it weighs."
+
+"But the number's already everywhere."
+
+"Numbers often are," said Pat. "That is what a ledger is for." It turned the tray a little, so the sun bounced off it into the dock leaves and made a small moving spot of light on Teasel's wing. "You should tell Clary."
+
+"I know."
+
+"You should tell her now," said Pat. "Before you think about it more. Thinking about it more will not change the honey. It will only make your antennae go flat. Yours are already quite flat."
+
+Teasel reached up and felt them. They were, in fact, very flat.
+
+"What if I was wrong?" she said.
+
+"Then you were wrong," said Pat. "Then we will know. That is better than not knowing."
+
+"What if I was right?"
+
+"Then you were right," said Pat, "and you will have spent a morning under a dock leaf for nothing, which is also worth knowing." It held out a cup from the tray. "Here. It is empty. It is clean. You can carry it to the ledger house, so your legs have something to do."
+
+The label on the cup said CUP 6 (EMPTY) (CLEAN). Underneath it, smaller, there was another line that Teasel was sure had not been there a moment ago, though she had not seen Pat write it.
+
+It said: FOR ASKING.
+
+## Chapter 86: One Line, So You Can Still Read It
+
+Clary was in the back room of the ledger house, the one Millrace had painted the year before so the walls were a sort of faded primrose, sorting the week's pages into piles by valley. She looked up when Teasel came in with the empty cup held out in front of her like a lantern, and Pat clinking along behind.
+
+"You look like you swallowed a wasp," said Clary.
+
+Teasel told her. It came out much faster the second time, all in one go, leaf and seed and five places.
+
+Clary listened with her head on one side. When it was over she did not say anything for a moment. Then she reached into the pile of new pages, found the allotment page, and laid it flat on the table between them.
+
+"There it is," she said. "Five and a half. Your name. Signed." She looked at it with what Teasel thought was terrible seriousness, and then, unexpectedly, she smiled. "Do you know what I did in my first month?"
+
+"No."
+
+"I weighed the same comb twice and wrote both numbers in the same column, because I forgot I'd already done it, and the Hilltop page said that one comb had made eleven units of honey in a week." Clary tapped the table. "Eleven. Pim came down from the copy room so fast she knocked over the ink."
+
+"What happened?"
+
+"I crossed it out," said Clary. "And Pim made me write why. And then she made me go up to Hilltop and say sorry to their queen in person, which was the worst part, because their queen is very kind and kept giving me pollen." She pulled the page closer. "Right. Here's what we do. We don't change your number. We rerun it."
+
+"From the dab?"
+
+"From the dab," said Clary. "Pat?"
+
+Pat had already gone. It came back a minute later with a cup from the shelf, sealed with wax, with two labels on it. The first said ALLOTMENTS, CLOVER, WEEK 23, WEIGHED BY TEASEL (COBB HOLLOW), 5½. The second, underneath, said SEALED AT THE BIN. LID NOT OPENED SINCE.
+
+"We need the comb weighed again too," said Clary. "The dab only tells us the honey's the same honey. We'll send someone up to the bin."
+
+"Me?" said Teasel.
+
+"No," said Clary. "Not you. That's the point of it. Somebody who doesn't know what you got." She went to the door and looked out at the stump, where the morning's counters were sitting about in the sun waiting for their pages. "Burnet. And Sloe. One each. Don't tell each other."
+
+Burnet and Sloe went off toward the allotments without asking why, because counters were used to being sent off without being told why, and to coming back with a number and not being told whether it was the right one until later.
+
+Then there was nothing to do but wait.
+
+Teasel had expected to wait somewhere awful, in front of everyone, perhaps on the stump with her name on a slate. Instead Clary gave her a job. It was copying, the dullest job in the ledger house: the Far Valley pages had come down in a different hand, very small and slanting, and they had to be copied out large for the shelf so that anybody could read them.
+
+"Copy every line," said Clary. "Even the Anything odd. Especially the Anything odd."
+
+Teasel sat at the table and copied. The Far Valley hive lived in a hollow fence rail by a shallow pond and they had had a frog on the landing board for three days, which they had written down in great detail and some alarm. They had also had a week of rain and a counter called Bryony who was clearly having a very hard time with the scale, because three of her numbers were crossed out.
+
+Teasel stopped copying and looked at them.
+
+Each one was crossed out with a single line, so you could still read the number underneath. Next to each was a new number, and next to that, very small, a few words. Reweighed, comb still wet. Reweighed, wrong scale. Reweighed, my mistake, read the seed before it stopped.
+
+And then, every time, the same name. Bryony, Far Valley.
+
+"Clary," said Teasel. "Do lots of counters do this?"
+
+"Do what?"
+
+"Cross things out."
+
+Clary came over and looked at the page. "Oh, Bryony," she said fondly. "She's very good. She's the most careful counter in the Far Valley." She saw Teasel's face. "That's why there are crossings out. Careful counters find their own mistakes. The ones you worry about are the ones whose pages are perfect every week for a year."
+
+She went to the shelves on the far wall, the old ones, where the oldest pages lived in their bark folders, and came back with one. It was a Cobb Hollow page from a summer so long ago that the bark had gone almost silver. On it, in a neat, small hand that Teasel had seen on the guide and on the first copy of the rules, there was a number crossed out with one line.
+
+Comb patched at rims, it said. Measurement does not count. Asked to rerun.
+
+Then, underneath, in the Anything odd line: Marjoram looks guilty.
+
+"That's Juniper," said Clary. "She ran this house for years. She crossed out more numbers than anybody. She crossed out her own scale once, in front of the whole meadow." She put the page down very gently. "There's a whole shelf of her crossings out. I go and read them sometimes when I've had a bad week."
+
+Teasel looked at the line through the old number. It was perfectly straight. You could read the number under it as clearly as the day it was written.
+
+Burnet came back first, in the middle of the afternoon, a little out of breath. She gave Clary a folded strip without a word and went out again. Sloe came back half an hour after that and did the same. Pat weighed the dab from the shelf on the checked scale in the corner, the one with three labels on it, while everyone watched.
+
+Clary unfolded the strips one at a time and laid them next to the page.
+
+Burnet: five and a quarter.
+
+Sloe: five and a quarter.
+
+Pat's dab, worked back to a comb: five and a quarter, near enough.
+
+"A quarter out," said Clary.
+
+Teasel let out a long breath that she seemed to have been holding since Tuesday. "So I was wrong."
+
+"You were a quarter out," said Clary. "Which is right on the line of the margin. Which is exactly the sort of thing we rerun." She pushed the page across the table, and a sharpened hairpin after it. "Go on."
+
+Teasel picked up the hairpin. Her foreleg shook a little. She drew one line through five and a half, as straight as she could make it, not too hard, so you could still read it. Next to it she wrote five and a quarter. Then, after thinking for a moment, she wrote the reason in the smallest, neatest scratches she had.
+
+Leaf blew across the scale. Read the seed before it stopped. Reweighed by Burnet and Sloe, and from the dab. My mistake.
+
+And she signed it. Teasel, Cobb Hollow.
+
+Pat rolled forward and took the page and studied it through its lens for a long time. Then it went to the shelf, found the sealed cup, and added a third label beneath the other two. It wrote slowly, and when it was done it turned the cup so Teasel could read it.
+
+REWEIGHED. 5¼. CROSSED OUT PROPERLY.
+
+"Now it has to go to the copy room," said Clary. "And Gorse Bank, and Millrace, and back to the allotments. Every copy gets the line."
+
+"All five?"
+
+"All five," said Clary. "Six, if Millrace painted it. They'll paint the line too. They love painting lines."
+
+They had, in fact, painted it. Teasel flew up the river on Thursday with the correction and found her five and a half on the bottom corner of the big Millrace slate, in neat green letters. A Millrace bee called Rush the Younger listened to her explanation, nodded seriously, fetched a pot, and painted a single straight line through it. Then he painted five and a quarter next to it, and underneath, because he could not help himself, a very small leaf.
+
+On the way home Teasel counted the fence posts. There were the same number as always. She found that she had stopped worrying about it somewhere around the ninth one, and that she was hungry, and that the clover by the river was open, and that nobody had looked at her any differently all day except Pat, who had made the kettle noise twice.
+
+## Chapter 87: The Wet Autumn
+
+It started raining at the end of August and, as far as anybody could tell, did not intend to stop.
+
+It was not heavy rain at first. It was the soft, steady kind that settles into a valley like a guest who has brought a great deal of luggage. It rained on the clover, which shut. It rained on the lime trees, which had finished anyway. It rained on the sheep, who did not seem to notice, and on the farmer, who noticed a great deal and could be heard saying so to the dog.
+
+Every hive in the ledger wrote it down. That was the first sign that something unusual was going on, because every weather box in the valley said the same thing for nineteen days in a row. Rain. Rain, light. Rain. Disc did not go soft. Rain. Rain, heavier in the evening. Cobb Hollow's counters ran out of different ways to write it and started drawing a small cloud instead, which Pim, who was very old now and very strict, allowed only after it had been agreed by four hives and written into the guide as an approved symbol.
+
+"A cloud means rain," said Pim, from her chair in the copy room. "It does not mean drizzle. It does not mean mist. It does not mean a cloud that went past and did nothing. If you want those, write them in words."
+
+"What about a cloud with lines under it?" asked a young counter from the church tower.
+
+"That," said Pim, "is two symbols. We will discuss it in spring."
+
+The bees stayed home, mostly. There was not much to forage, and wet wings are slow, and the stores were good after a strong summer. In Cobb Hollow they fanned the combs and told stories and cleaned the brood cells three times over. In the ledger house by the river, the counters had more time than they knew what to do with, so they did the sort of jobs that are always waiting: recopying faded pages, mending folders, checking the labels on Pat's shelf of sealed cups against the pages they belonged to.
+
+It was Clary who first said something about the river.
+
+She said it on the twentieth day, standing in the doorway of the ledger house, looking down. The stump stood on a little rise above the bank, and the ledger house stood behind the stump, and the river ran below both of them, brown and quick and wider than it had been in the morning.
+
+"It's up," she said.
+
+"It's always up after rain," said Burnet.
+
+"It's up past the second root," said Clary. "Look."
+
+There was a willow on the bank below the stump with a set of roots that came out of the earth like the knuckles of a hand, and every bee who had ever sat on the stump knew them. The first root was where the water stood in summer. The second was where it got to after a wet week. Nobody had ever seen it at the third.
+
+It was at the third.
+
+"Write it down," said Clary.
+
+Burnet went in and wrote it down. River at third willow root, she wrote, in the Anything odd line of the ledger house's own page. Then, after a moment: Never seen before by anybody here.
+
+Pat came out and looked at the river for a long time with its lens. Then it went back inside, and Clary heard the soft clink of cups being moved, and when she went to see, Pat had begun taking sealed cups off the bottom shelf and putting them on the middle one.
+
+"What are you doing?"
+
+"I am moving the bottom shelf up," said Pat.
+
+"The river's nowhere near the house."
+
+"It is not near the house now," said Pat. "I am a small tin robot. I have wheels meant for a kitchen counter. I am not able to swim." It placed another cup. "I would rather move a shelf for no reason than not move a shelf for a reason."
+
+Clary watched it for a moment. Then she rolled up her forelegs, in a manner of speaking, and helped.
+
+That night the rain came down harder than it had all month. It drummed on the bark roof of the ledger house and on the leaves of the alder and on the river itself, which made a new sound in the dark, a low hurrying roar that nobody in Cobb Hollow had heard before. Up in the oak, the old bees told each other it would be gone by morning. In the ledger house, Clary and Burnet and Teasel and Pat moved shelves until well past dark, the bottom row to the middle and the middle to the top, until there was nowhere left to move anything to and the top shelf bowed in the middle under the weight of eighty years of folders.
+
+"That's enough," said Clary at last. "We can't do any more tonight."
+
+"The first page," said Teasel suddenly. "Tamsin's first page."
+
+It was in its little case, under its flake of clear wax, on its own small shelf beside the guide. The shelf was at the height of a bee's head. It had always seemed high enough.
+
+Pat had already gone to it. It lifted the case, very slowly, with both antennae and the edge of the tray, and set it on the tray among the cups. Then it went back for the guide, the forty-four strips of lime bark between oak covers, and set that next to it. It looked at them both for a moment. Then it took off the polishing cloth from its handle and laid it over them both, like a blanket.
+
+"I will take these up to the oak," it said.
+
+"In the rain?"
+
+"I have a scarf," said Pat. It did. It was very old, and unraveled at one end, and it had a label on it that said FOR PAT, IN CASE OF HURRY. "Juniper said I should wear it if I was ever in a hurry. I am in a hurry."
+
+They watched it go up the sheep path in the dark, a small square shape with a blanketed tray, wheels squeaking in the wet grass, the scarf trailing behind. It went very slowly. It did not stop once.
+
+In the morning, the river was in the ledger house.
+
+## Chapter 88: What the River Took
+
+It was not very deep. That was the first thing Clary noticed, standing on the stump in the grey early light with her wings pressed flat against the drizzle. The river had come up over the bank in the night, up past the willow, up over the little rise, and it had gone into the ledger house through the door and through the gaps under the walls, and it had sat there, brown and still, about as deep as a bee is tall.
+
+It had not reached the top shelf. It had not reached the middle shelf, quite. It had soaked the bottom shelf all the way through, and the floor, and the table legs, and the basket of new pages by the door, and it had crept up the folders on the middle shelf from underneath, the way tea creeps up a sugar lump.
+
+By the afternoon it was going down. By the evening it was gone, leaving a line of mud on every wall at exactly the same height, which Burnet measured, because somebody had to.
+
+"Two pine needles and a bit," she said. "All the way round. It's very level."
+
+"Water usually is," said Pim.
+
+Pim had come down from the oak as soon as the river let anybody in. She was so old by then that she flew only short distances, and slowly, and two young bees from Gorse Bank had brought her down the sheep path in the linked-leg chair that the counters still used for elders. She sat in the doorway with her antennae up and looked at the room for a long time.
+
+Nobody said anything while she looked. The room smelled of river: mud and weed and a sort of cold green smell, with something else underneath it, the sad papery smell of bark that has been wet too long.
+
+"Right," said Pim at last. "Nobody touch anything yet. We count first."
+
+So they counted.
+
+It took four days. They took every folder off the bottom shelf and the middle shelf and carried it out onto the stump, which was dry by then, and laid them open in the thin autumn sun the way they had once laid out the pages of the Great Rerun. Then they went through them one at a time, every page, and sorted them into three piles.
+
+The first pile was for pages that were wet but fine. The bark had swelled and the edges had curled, but the scratches were still there, every number readable. Clary put a pebble on each one to keep it flat while it dried. There were a great many of these, more than anybody had dared hope.
+
+The second pile was for pages that could be read in places. The water had got into the scratches and blurred them, so that a five might be a six, or an eight might be a three, or a whole forage line had become a soft brown smear with the word CLOVER floating in the middle of it like a leaf on a pond.
+
+The third pile was for pages that could not be read at all. Some of them had come apart. Some of them were just mud.
+
+Teasel counted the third pile on the fourth evening. She did it twice, and then she asked Burnet to do it without telling her the number, and then they compared.
+
+"Two hundred and six," said Teasel.
+
+"Two hundred and six," said Burnet.
+
+Pim, in her chair, closed her eyes for a moment. Then she opened them again.
+
+"And the second pile?"
+
+"Four hundred and thirty," said Teasel. "About. Some of them are only one line gone. Some are nearly all gone."
+
+"Out of how many?"
+
+They looked at each other. Clary answered. "There were about nine thousand on the bottom two shelves. The top shelf's dry. The first page is dry, and the guide. Pat took them up to the oak." She paused. "And all the sealed cups are fine. They were up high."
+
+"So we lost six hundred pages," said Pim. "Give or take. Out of the whole ledger."
+
+"About that," said Clary.
+
+A young church tower counter, the one who had asked about the cloud with lines under it, said what most of them had been thinking for four days. "Then that's it, isn't it? For those ones. Those weeks are gone. Nobody can check them any more."
+
+Pim turned her head and looked at her. It was the look she had been giving young counters for longer than any of them had been alive, and it still worked.
+
+"What's rule twelve?" she said.
+
+The church tower bee thought. Every counter learned the rules by heart in school, and every counter forgot the middle ones. "Every hive keeps a copy of its own page," she said slowly.
+
+"And rule twenty-nine?"
+
+"Every new page is copied once for the copy room." She stopped. Then, more slowly: "And the Gorse Bank and Millrace page clerks copy every new page for their own shelves. On Wednesdays."
+
+"Where's the copy room?" said Pim.
+
+They all turned and looked at the ledger house. The copy room was the second room, on the side. It had a floor of packed river clay, a little higher than the main room, because Marjoram's builders had laid it on a slope. The mud line on its walls was lower. Barely a pine needle.
+
+"I'll go and look," said Clary, and went.
+
+She came back looking thoughtful. "Some of it's wet," she said. "The bottom shelf's bad. The others are dry. It's the same pages as in here, but not all the same ones on the same shelves. They were filed differently. By valley, not by year."
+
+"So some of the pages that were on the bottom shelf in here," said Pim, "were on a top shelf in there."
+
+"Some of them."
+
+"And Gorse Bank is on a hill," said Pim. "And the Millrace clerks keep their copies in the mill loft, which is up a ladder. And every hive in the ledger has a copy of its own pages, in its own hive, wherever that is." She sat back in her chair. "And Pat has a label on every sealed cup that says what the counter wrote."
+
+There was a short silence on the stump.
+
+"So it isn't gone," said the church tower bee.
+
+"It's somewhere else," said Pim. "That's the point of copies. You never find out whether they were worth making until the day something goes wrong. Most of the time it feels like a lot of extra scratching." She looked at the third pile, the mud pile, all two hundred and six of them, weighted down with pebbles on the stump. "Today it doesn't."
+
+Pat had come down from the oak that morning, the scarf still on, very muddy about the wheels. It had been going along the rows of drying pages all afternoon without saying anything, reading the labels on the folders and occasionally making a small clink. Now it rolled up beside Pim's chair.
+
+"I have made a list," it said.
+
+It held up a strip of bark. On it, in Pat's very smallest scratches, was every page in the third pile and the second pile, by hive, by week, by year. Next to each one was a mark. Some had a little oak leaf. Some had a little hill. Some had a little wheel. Some had a cup.
+
+"The leaf means a copy room copy might be dry," said Pat. "The hill means Gorse Bank has one. The wheel means the mill. The cup means I have a sealed sample with a label, so at least we know the number, even without the page." The lens whirred. "Most pages have three marks. Some have two. A few have one."
+
+"And none?" said Pim.
+
+Pat's antennae dipped slightly. "Some have none," it said. "I will not know how many until we look."
+
+"Then we'll look," said Pim. "Clary, you're in charge of it. I'm too old to be in charge of anything that needs flying." She settled into her chair. "Start tomorrow. Write everything down. Label every copy as a copy. And for anything we can't find, we don't make it up. Is that clear?"
+
+"Yes, Pim."
+
+"Good," said Pim. Then, more quietly, looking at the line of mud on the ledger house wall, she said, "Juniper would have had this done in a week."
+
+"Juniper had you," said Clary.
+
+Pim made a noise that, from anybody else, would have been a laugh.
+
+## Chapter 89: Every Copy Comes Home
+
+The pages came back all through October, in ones and twos and armfuls, from every direction a bee could fly.
+
+Clary had sent out a list. It was Pat's list, copied fair, with every lost or blurred page on it by hive and week, and it went to every hive in the ledger on the first dry morning, carried by a chain of runners who handed it from hive to hive along the fence and over the ridge and up the hill. At the bottom, in Clary's hand, it said: If you have a copy of any of these, please send it. Do not send the only one you have. Copy it first and send the copy. Write on it who copied it and from what.
+
+That last part had been Pat's idea, though it was an old rule, from the year Highfold joined. Every copy must say it is a copy, and where it came from, and who made it. So that if a copy is wrong, anybody can go and look at the one it came from.
+
+The Gorse Bank clerks came first. They had all the Wednesday copies going back further than anybody had kept count, on shelves cut into the dry earth of the bank under the gorse, where no river had ever been or ever would be. They flew down with forty pages the first day and fifty the second, and a young clerk called Moss the Third, granddaughter of the Moss who had once chased a wasp out of a comb halfway through weighing, sat on the stump and read every one of them aloud while Clary checked it against the list.
+
+"Stoneleigh, week fourteen, the summer of the badger," Moss read. "Copied by Fern, Gorse Bank, from the ledger house page, on a Wednesday. Clover and lime. Six and a quarter. Rain on day two."
+
+"That's on the list," said Clary. "Third pile. Mud." She made a mark. "Next."
+
+The Millrace clerks came next, by the river, though they flew well clear of it now. Their copies were in green ink, like everything at Millrace, and some of them had small leaves painted in the corners, which strictly speaking was not allowed but which nobody had ever had the heart to stop. They brought sixty pages and an apology, because the mill loft leaked in one corner and they had lost nine of their own copies to drips. Rush the Younger had written down which nine, so that nobody would be confused.
+
+Then the hives' own copies started arriving. These were the strangest, because every hive kept its pages differently. Hilltop kept theirs rolled in a hollow stem. The church tower kept theirs flat under a loose stone in the belfry, where they had got slightly dusty and smelled of bell rope. The fence post colony had kept theirs in a crack in the post, which meant they were long and thin and had to be uncurled by three bees at once. The allotments kept theirs in an old seed packet that said RUNNER BEANS on the front, and had done for so long that most allotment bees thought that was just what the ledger was called.
+
+Highfold sent their copies down on slate moss, the way they always had, with every number in both sets of units and the shortest-day calendar on top. A bee called Corrie the Younger brought them over the bog in a little sled that Highfold had copied from Pat's, years ago. She stayed for two days and sorted them herself, because nobody else in the low valley could read the shadow tables as fast.
+
+Teasel was given the cups.
+
+It was a strange job and she liked it more than she had expected. Pat brought the sealed cups down from the high shelves of the ledger house one at a time, each with its labels: hive, forage, week, the weight, who weighed it. For every page in the mud pile, Teasel went looking for a cup that matched. When she found one, she copied the label onto a new strip of bark, and wrote under it: From Pat's sealed cup. Number only. Forage line from cup label. No weather box. Copied by Teasel, Cobb Hollow.
+
+"It's not a whole page," she said to Pat, the first evening. "It's just a number with some words."
+
+"It is the number with the right words," said Pat. "That is most of a page."
+
+"What about the weather?"
+
+"The weather is not in the cup," said Pat. "So you write that the weather is not in the cup. Then nobody thinks you forgot it."
+
+So she wrote it, every time. No weather box. Not in the cup.
+
+As October went on, the stump began to fill up again with new piles. The rebuilt pages went into one, each one with its label: COPY, and where from, and who. When a page had come back from two places, from Gorse Bank and Millrace, say, or from the hive's own copy and from Pat's cup, Clary laid the two side by side and read them together. Usually they matched. Twice they did not, and both times it turned out that one of the copiers had made a slip, a seven for a one, a line skipped. Both times the copier crossed it out with one line and wrote why.
+
+"That's good," said Clary, the second time.
+
+"It's two mistakes," said Burnet.
+
+"It's two mistakes we found," said Clary. "Because we had two copies. If we'd only had one, we'd never have known."
+
+By the first frost, they had found copies for every page in the second pile. Every blurred number had been read again from somewhere dry. Every smeared forage line said CLOVER, or LIME, or, in one case, CLOVER AND A SORT OF BIG YELLOW FLOWER NOBODY KNEW, which was copied faithfully three times from three different places.
+
+The third pile took longer. Of the two hundred and six pages that had turned to mud, Gorse Bank had a hundred and ten. Millrace had sixty-three that Gorse Bank did not. The hives sent twenty-five more. Pat's cups covered six.
+
+That left two.
+
+Clary laid them out on the stump on a cold morning in November, side by side. They were not really pages any more. They were two flat brown shapes on two flakes of bark, with nothing on them anyone could read at all, except, on one, in the top corner, what might have been part of an S.
+
+"Which are they?" said Pim. She had come down for it, in the chair, with a scrap of the old sock tucked round her for warmth.
+
+Pat read from its list. "Salt marsh. The first summer they joined. Weeks one and two."
+
+"No copies?"
+
+"The salt marsh hive kept their own copy in a shell on the beach," said Pat. "The shell was washed away the same autumn. It is written in their Anything odd line. The clerks at Gorse Bank and Millrace did not copy those two weeks, because those were the two weeks just before the Great Rerun, and every clerk in the valley was busy cutting pages and checking scales for it. The copy room copy was on the bottom shelf." Its antennae dipped. "There is no cup. The salt marsh counters weighed their own first two weeks, before they knew the rule, and nobody sealed a dab."
+
+"So they're gone," said Teasel.
+
+Pim looked at the two brown shapes for a long time.
+
+"Get me a fresh page," she said.
+
+Clary brought one. Pim took the hairpin in her foreleg, very slowly, because her legs were not steady any more. She did not try to write a number. She wrote, at the top, in the best letters she still had: SALT MARSH, FIRST SUMMER, WEEKS ONE AND TWO.
+
+Underneath it she wrote: LOST IN THE FLOOD. NO COPY FOUND. WHAT WE KNOW:
+
+And then she wrote what they knew, which was not much. That there had been two weeks. That the salt marsh had weighed its own comb. That week three, which they did have, said sea lavender and willowherb, and that the salt marsh counters had written in week three, "Better than the last two, we think," which was all anybody would ever know about the last two.
+
+She signed it. Pim, Gorse Bank and Cobb Hollow.
+
+"We put it on the shelf," she said. "In the right place. With the mud ones folded inside it, so anybody can see what's left of them. And if a copy ever turns up, from anywhere, we put it next to this and say where it came from."
+
+"What if it never turns up?" said the church tower bee.
+
+"Then the shelf says so," said Pim. "That is still true. A gap with a label on it is part of a ledger. A gap with nothing on it is a lie waiting to happen."
+
+Pat made a new label for the folder. It took it a long time, and it would not let anyone see until it was finished.
+
+It said: SALT MARSH, WEEKS 1 AND 2. LOST. STILL LOOKING.
+
+## Chapter 90: The Beetle with the Cart
+
+The beetle arrived in the spring, on a morning when the blackthorn was out along the hedge and the river had gone back to sitting politely at its first willow root as if nothing had ever happened.
+
+Teasel saw him first. She was on the stump with a row of new counters, teaching them the fence posts, when one of them said, "What's that?" and pointed with her antenna down the cart track.
+
+It was a cart. It was half a walnut shell, very old and very dark, with two wheels cut from acorn cups and a handle made of a long bent thorn. It was piled so high with things that it leaned. There were strips of bark tied with grass, and flakes of slate, and curls of birch, and dried leaves pressed flat and stacked like plates, and on top of all of it, held down with a loop of spider silk, a snail shell with something rolled up inside.
+
+Pulling it, slowly, with the handle braced against his front, was a beetle.
+
+He was a ground beetle, long and black and shining, with a faint purple sheen along the edges of his wing cases when the sun caught them. He had very long legs and a very long face and he walked as though he had been walking since the beginning of the world and saw no reason to change the pace now. He came up the track, and across the grass, and stopped at the bottom of the stump, and set down the handle of the cart with great care.
+
+"Good morning," he said. He had a deep, slow, dusty voice, like a drawer that has not been opened for a long time. "Is this the place with the ledger?"
+
+"It's the ledger house," said Teasel. "Behind the stump."
+
+"Ah," said the beetle. He looked at the ledger house for some time. "It is very large."
+
+"It's got three rooms. And a copy room."
+
+"Three rooms," said the beetle, with deep satisfaction. "And a copy room." He bowed, slowly, so that his long face nearly touched the grass. "My name is Orrin Pell. I am an archivist. I collect things that have been written down." He straightened up. "I have come a long way to see your ledger. Four summers. Possibly five. I lost count somewhere in the second, which is unusual for me."
+
+The new counters stared at him. One of them had stopped in the middle of counting a fence post and forgotten which one she was on.
+
+"What do you collect?" asked Teasel.
+
+"Everything," said Orrin Pell.
+
+He showed them. It took all morning, because he did nothing quickly, and because every single thing in the cart had a story, and he told every story in full.
+
+There was a strip of bark from an ant colony under a paving stone in a town three valleys east, on which the ants had scratched the number of grains of sugar they had carried home each day for a month. There was a flat leaf from a moth who lived in a barn, with a tally of how many times the barn lamp had been lit. There was a slate flake with a snail's trail on it, which a snail had made by crawling the length of a garden wall, so that anybody could see how long the wall was in snail. There was a curl of birch from a hive of wild bees in a cliff, with marks on it that might have been honey and might have been days, nobody knew. There was a dried bean pod in which a family of earwigs had kept a list of all their cousins, which was very long, and in places very rude.
+
+"I copy them," said Orrin Pell. "Wherever I go, if I find something written down, I copy it, and I put the copy in the cart. Sometimes I take the thing itself, if the one who wrote it has gone and nobody wants it any more. Mostly I copy."
+
+"Why?" said one of the new counters.
+
+The beetle looked at her for a long, mild moment.
+
+"Because if nobody copies a thing," he said, "it is only in one place. And one place is a very small place to be."
+
+Clary came out of the ledger house around noon, having heard there was a beetle, and listened to the end of the story about the earwigs, and then took Orrin Pell inside to see the shelves. He stood in the doorway of the first room for a very long time without saying anything. Then he walked along the shelves one by one, slowly, with his long face close to the folders, reading the labels.
+
+"Every page has a name on it," he said at last.
+
+"Rule thirty-three," said Clary.
+
+"And the flowers. And the weather."
+
+"Forage line and weather box. Every page."
+
+"And this." He had stopped at a folder in the second room and was looking at a page through the gap at the top. It was one of the rebuilt ones from the autumn, with Teasel's note at the bottom. No weather box. Not in the cup. Copied by Teasel, Cobb Hollow. "It says what it doesn't have."
+
+"That's so nobody thinks we forgot it," said Teasel, who had followed them in.
+
+Orrin Pell turned his long face toward her and looked at her for a while.
+
+"In my cart," he said, "I have a great many things that do not say what they are. I have the ant numbers. I do not know if the ants counted every grain, or only the big ones. I have the cliff marks. I do not know if they are honey or days. I have a slate from a lake, and I have never known which way up it goes." He looked back at the page. "I have been copying things for a very long time, and I have never once thought to write down what was missing."
+
+"You could start," said Teasel.
+
+"I could," said Orrin Pell slowly. "Yes. I could."
+
+He asked if he might stay a while. Clary said he could stay as long as he liked, there was room under the stump for the cart, and that if he wanted to copy the ledger there was a table in the copy room nobody used in the mornings. Orrin Pell said that he would like that more than anything he could think of, and that he would not get in the way, and that he copied very slowly but very well.
+
+Pat found him at the copy room table the next morning. It rolled up, as it rolled up to everyone, and swiveled its lens at the long black beetle bent over a sheet of bark, and at the cart outside with its tower of strips and slates, and its antennae went slowly up and up and up until they were as straight as they could go.
+
+"There are no labels," said Pat, very quietly, looking at the cart.
+
+"There are not," said Orrin Pell.
+
+"None of them."
+
+"I am afraid not. A few have my scratches on the back. Where I found them. When, if I remember."
+
+Pat made a sound. It was not the kettle noise. It was a small, high, strangled whistle, like a kettle that has seen something it will need a long time to get over.
+
+"I have a roll of spare labels," said Pat. "It is quite a large roll."
+
+"I should be very grateful," said Orrin Pell.
+
+They spent the whole of that week together, the tin robot and the beetle, at the copy room table and out by the cart. Orrin Pell told Pat the story of each strip and slate and leaf, slowly, in full, everything he could remember about where he had found it and who had written it. Pat wrote it all down on labels in its smallest scratches and stuck them on, one by one, and smoothed them down with the polishing cloth. Where Orrin Pell could not remember, Pat wrote that he could not remember. On the slate from the lake, which nobody knew the right way up, Pat wrote WHICH WAY UP: UNKNOWN on both sides.
+
+By the end of the week the cart looked different. It still leaned. But every single thing in it had a small white label sticking out from it, like a leaf on a twig, and from a distance the whole walnut shell seemed to be sprouting.
+
+## Chapter 91: The Shell on the Beach
+
+On the eighth day, Orrin Pell came to the snail shell.
+
+It had been on top of the cart the whole time, held down with its loop of spider silk, and he had left it till last because, he said, it was his favourite, and he liked to save his favourite things. He untied the silk and lifted it down, and Pat rolled closer with a label ready.
+
+Inside the shell there was a roll of something pale and thin. Orrin Pell drew it out with the very tips of two legs. It was a long strip of dried seaweed, the flat brown ribbon kind, and on it, in faded scratches, there were lines of marks.
+
+"I found this on a beach," he said. "Two summers ago. Perhaps three. There had been a very high tide in the night, and the beach was covered in everything the sea had decided it did not want any more, and I was going along it looking, the way I do. There was a big shell, a whelk, pushed up against a rock. Inside the whelk, there were strips of bark, very wet. They were coming apart as I watched." He laid the seaweed out on the table with great care. "I could not take them. They would not have lasted the day. So I sat on the rock and I copied them, as fast as I could, which is not very fast, onto the only thing I had, which was this. Then I left the bark in the whelk, in case whoever had put it there came back."
+
+"What did they say?" asked Pat.
+
+"I do not know," said Orrin Pell. "I did not know how to read them. They were numbers, and some words. I copied the shapes."
+
+Teasel, who had been sitting at the other end of the copy room table copying a page from Hilltop, put down her hairpin.
+
+She came and looked at the seaweed. Her antennae, which had been perfectly ordinary a moment before, began to rise.
+
+The first line said: SEA LAV. WILLOWHB. A BIT OF THRIFT.
+
+The second line was a set of marks that Teasel had seen on every page she had ever copied, because it was the shape of a weather box, drawn very small, with the boxes filled in.
+
+The third line said: 4¾. And then, in tiny scratches, WE WEIGHED IT OURSELVES. IS THAT ALLOWED.
+
+"Clary," said Teasel. "Clary. CLARY."
+
+Clary came running from the second room with a folder in her foreleg and ink on her antennae, which was what she looked like on most mornings. Teasel did not say anything. She just pointed.
+
+Clary read the seaweed. She read it again. Then she put the folder down very slowly on the table, and went to the shelf in the corner of the copy room, where there was a folder with a label on it that said SALT MARSH, WEEKS 1 AND 2. LOST. STILL LOOKING. She brought it back and opened it.
+
+Inside was Pim's page: LOST IN THE FLOOD. NO COPY FOUND. WHAT WE KNOW. And folded inside that, the two flat brown shapes on their bark, with what might have been part of an S in the top corner of one.
+
+They laid them all side by side. Pim's page. The mud. And Orrin Pell's long brown strip of seaweed.
+
+There were two weeks on the seaweed. Week one: four and three-quarters. Week two: five. Both with the forage line, sea lavender and willowherb and a bit of thrift. Both with weather boxes, and the salt marsh had had a great deal of weather, mostly wind. Both with an Anything odd line. Week one said: CRAB. Week two said: SAME CRAB.
+
+And at the bottom of each, where a name should be, there was a scratch that Orrin Pell had copied very carefully, the shape of it exactly, without knowing what it meant.
+
+"That's a name," said Clary. "That's a salt marsh name. They write them with a curl."
+
+"Is it the right one?" said Teasel. "It might not be. It might be a different hive. There might be other bees on other beaches."
+
+Clary looked at her. Teasel saw her decide something, and then saw her decide not to say it, and say something else instead.
+
+"Good," said Clary. "Yes. It might. How do we find out?"
+
+Teasel thought. It was the question they were taught to ask in school, on the first day, and the one that kept being useful long after the fence posts. How do we check?
+
+"Week three," she said. "We've got week three. It's on the shelf. It says, better than the last two, we think." She went and got it. Week three said five and a half. "Four and three-quarters, five, five and a half. So they were getting better. That fits."
+
+"That fits," said Clary. "It doesn't prove anything. But it fits. What else?"
+
+"The forage line," said Teasel. "Week three says sea lavender and willowherb. These say the same. With thrift." She looked at the mud again. "And the S. On the mud. Salt marsh pages start with SALT. That could be the S."
+
+"Could be," said Clary. "What else?"
+
+Teasel looked at the name, the scratch with the curl. "We could ask them," she said. "We could take it to the salt marsh and ask them if they know whose name it is."
+
+So that is what they did. Teasel flew it there herself, with a copy, not the seaweed, because you do not carry the only copy of anything across open country in spring wind. It took her most of a day, along the river to the place where it went wide and flat and smelled of salt, and then over the marsh to the hive in the old wreck of a rowing boat where the salt marsh bees lived. Pat had made her a cup to carry it in. It said COPY OF A COPY. ORIGINAL ON SEAWEED, IN THE COPY ROOM. MADE BY TEASEL.
+
+The salt marsh bees passed the copy round the whole hive. It went to their counters first, who did not recognise the name, and then to the old foragers, and then, eventually, to a very old bee near the brood comb who had been a counter once, long ago, and who looked at the scratch with the curl for a long time without saying anything.
+
+"That's Wrack," she said at last. "She was our first counter. She was my aunt." She touched the copy, very gently. "She kept the pages in a whelk. She said the sea wouldn't dare take anything from a whelk." She made a small dry noise. "She was wrong about that."
+
+"Does it look right?" said Teasel. "The numbers. The crab."
+
+"The crab is right," said the old bee. "That crab was there all summer. We called it Edgar." She looked up. "Is this from the flood? You lost these in the flood?"
+
+"We lost ours," said Teasel. "And your shell washed away. But a beetle found it on the beach, and copied it before the bark came apart. We didn't know until last week."
+
+The old bee looked at the copy for a long time.
+
+"Then she wasn't wrong," she said. "Not completely. The sea took it. But somebody was walking past."
+
+When Teasel got back to the ledger house it was nearly dark, and Orrin Pell and Pat were still at the copy room table, and Clary was there with Pim, who had come down in the chair specially. Teasel told them. Wrack, the first counter. The whelk. The crab called Edgar.
+
+Pim listened to all of it. Then she held out a foreleg for the hairpin.
+
+On her own page, under WHAT WE KNOW, she wrote a new line, very slowly. Copy found. Seaweed, copied from the bark in the whelk by Orrin Pell, archivist, on the beach, the morning after a high tide. Counter: Wrack, salt marsh, confirmed by her niece. Matches week three. She signed it.
+
+Then Pat took the old label off the folder, very carefully, so it was not torn, and stuck it on the inside of the cover, where anybody could still read it. And on the front, it put a new one.
+
+SALT MARSH, WEEKS 1 AND 2. FOUND. COPY BY ORRIN PELL (BEETLE). WE KEPT LOOKING.
+
+Orrin Pell stayed until midsummer. He copied the whole of the rules, and the forty-four strips of the guide, and as much of the ledger as he could manage at his pace, which was not very much, but was very neat. When he left, the cart leaned more than ever, and it had a new section at the back, in a flat box Marjoram's builders had made him with an oak leaf on the lid, labeled COBB HOLLOW LEDGER (PART). COPIED BY O. PELL. WHAT IS MISSING: MOST OF IT. On the handle Pat had tied a roll of spare labels.
+
+"Where will you go?" asked Teasel.
+
+"East, I think," said Orrin Pell. "There was a moth with a lamp. I copied his tally, but I never asked him whether he counted the nights the lamp was lit but nobody was in the barn." He took up the handle of the cart and leaned into it, and it began to move, slowly, with a creak. "I should like to go back and ask."
+
+## Chapter 92: The Girl with the Glass
+
+The farmer had a child that summer. She had probably been there in earlier summers too, but smaller, and mostly in a sling on his front, and bees do not pay much attention to slings. This summer she was walking, and running, and climbing on gates she had been told not to climb on, and she came down to the sheep field every morning with her father when he went to count the ewes.
+
+She did not help count the ewes. She had other things to do. She had a notebook with a red cover and a pencil on a string, and she had a magnifying glass on a ribbon round her neck, the cheap plastic kind that comes free in a box of something, and she used it to look at everything.
+
+The bees of Cobb Hollow wrote her down on the first day. Child (farmer's), they wrote in the Anything odd line. Red book. Glass on a string. Looked at a dandelion for a long time.
+
+On the second day she looked at a snail for a long time. On the third day she looked at a cowpat for a long time and her father said something sharp, and she stopped. On the fourth day she came down to the bottom of the field, where the old oak was, and sat down in the grass at the foot of it, and looked up.
+
+Clary was on the landing board when it happened. She had come up from the ledger house to check the door, which was a thing counters did from time to time, the way you might check that a clock is still going. Millrace had repainted the long line in the spring, fresh and green, and Clary liked to read it all the way round onto the frame and back, to make sure nobody had changed a word.
+
+She was at WEIGHED ON A CHECKED SCALE when a shadow fell across the whole door.
+
+Clary looked up, and up, and saw an enormous eye.
+
+It was the child's eye, behind the magnifying glass, which made it look about the size of the moon. It was very close. It was looking straight at the door. It was, Clary realised with a feeling like falling off a twig, reading.
+
+The eye moved slowly along the green line, right to left, and then left to right, and then right to left again, as if it had lost its place.
+
+Clary did not move. Every bee on the landing board had gone completely still, the way bees go still when a bird passes, though nobody had ever seen a bird do anything quite like this.
+
+The child took the glass away from her eye. She sat back on her heels. She opened the red notebook, and licked the end of the pencil, which Clary had never seen anyone do and found horrifying, and began to write.
+
+She wrote slowly, with her tongue between her teeth. Then she looked through the glass at the door again, and wrote some more. Then again. It took her a very long time. Her father called her from the top of the field, twice, and she called back, "In a minute," in the voice of a child who means a long minute.
+
+When she had finished she closed the book, and stood up, and said, quite loudly, to the oak tree, "Thank you."
+
+Then she ran up the field.
+
+Nobody on the landing board said anything for a while. Then a young forager said, "Did she just copy the door?"
+
+"Yes," said Clary.
+
+"Why?"
+
+"I don't know," said Clary. "I don't know if she could even read it. Our scratches are very small. Even with the glass." She looked at the door. "She was trying, though."
+
+Pat was in the grass at the bottom of the oak, where it had been all along, sitting very still with its tray. It had not moved while the child was there. It had a rule about humans, it had told Clary once: be a small tin thing in the grass, and say nothing, and let them decide what they see. Most of the time they saw a toy and walked past.
+
+The child had not walked past. On her way up the field she had stopped, and looked down, and seen it.
+
+She had crouched. She had looked at Pat through the glass for a long time, at the lens and the antennae and the polished tray with its row of thimble cups. She had read the side of its head. Then, very gently, she had said, "Hello, Pat."
+
+Pat had said nothing. That was the rule.
+
+The child had reached out one finger and touched the tray. Then she had taken her finger away again, as though she had remembered something, and she had straightened Pat a tiny bit, so that it was facing the oak again, and the door. "There," she said. "So you can watch." And she had gone.
+
+When Clary came down off the landing board, Pat was still exactly where the child had left it, facing the door.
+
+"Are you all right?" said Clary.
+
+"She did not land on the tray," said Pat.
+
+"She didn't."
+
+"Most people land on the tray," said Pat. "She put it straight." The lens whirred. It was quiet for a moment. Then it made the kettle noise, very softly, and kept making it, and did not explain why, and Clary did not ask.
+
+That evening, in the Anything odd line, the counters wrote: Child (farmer's) read the door with the glass and copied it into the red book. Said thank you to the oak. Said hello to Pat. Did not land on the tray.
+
+And underneath, in Pat's scratches, because Pat always added something: She put me straight.
+
+## Chapter 93: The Jam Jar
+
+She came back the next morning, and the morning after that, and most mornings after that for the rest of the summer.
+
+She did not always copy the door. Some mornings she just sat at the foot of the oak with the red book open on her knees and watched the bees come and go from the landing board, and wrote things down. The counters could not read what she wrote, because it was upside down from where they sat and in letters the size of a whole comb, but they could see that she was writing in rows. Some of the rows had numbers.
+
+"She's counting us," said Burnet, on the fifth morning.
+
+"She's counting something," said Clary. "She keeps looking at the clover and then at the door."
+
+"What do you think she's counting?"
+
+"Go and look," said Clary. "If you dare."
+
+Burnet dared. She flew down very carefully when the child was looking the other way and landed on the top edge of the red notebook, and walked along it, and looked down. The child did not notice. Burnet came back with her antennae quite flat with astonishment.
+
+"It's the foragers," she said. "She's put a mark for every one that went to the clover. And a different mark for every one that came back. In rows. With the time next to it, from that watch thing on her wrist." Burnet sat down hard on the landing board. "She's counting foragers per hour."
+
+"That's strip four of the guide," said Teasel, who had been listening. "That's the very first thing Tamsin ever counted."
+
+"I know," said Burnet. "She's doing it wrong, though. She's counting the same bee twice when it goes round the oak."
+
+"Everybody does that at first," said Clary. "I did."
+
+It was the jam jar that started the argument.
+
+The child brought it down in the second week. It was a small clean jam jar with the label soaked off, and she had drawn lines up the side of it in black pen, very carefully, with a ruler, and numbered them. She pushed a stick into the ground next to the fence post nearest the oak and tied the jar to it with string, open end up. Then she got a card from the back of the red notebook and wrote on it in big letters, and propped it against the post.
+
+It said: RAIN.
+
+And underneath, smaller: FOR THE BEES.
+
+That afternoon it rained, a short warm shower that came across the field and was gone again in a quarter of an hour. The next morning the child came down and looked at the jar, and wrote the number in the red book, and then, after a moment's thought, wrote it on the card as well, under RAIN, in the same big letters. 4 mm. And a date.
+
+Then she looked at the oak for a while, as if waiting for something, and went away.
+
+"It's for us," said a young counter from the church tower. "She said. It says. FOR THE BEES."
+
+"We already have a weather box," said Burnet.
+
+"We have a disc," said the church tower bee. "And a cloud. We don't have a way of saying how much rain. We just say rain, light, or rain, heavy. That jar says four. Exactly."
+
+"It says four in her units," said Burnet. "We don't know what an mm is."
+
+"We could find out."
+
+"How?"
+
+They argued about it on the landing board for two days. Then they took it down to the ledger house, where Pim was, because there was a rule for this sort of thing and Pim knew all the rules.
+
+Pim listened to both sides from her chair. She was very old now, and she listened with her eyes closed, which made some of the younger counters think she had fallen asleep. She had not. She never had, not once in all the years.
+
+"What does the guide say," she said, when they had finished, "about a new kind of measure?"
+
+There was a pause. Teasel answered. "Strip twenty-two. Before you use it, check it against something you already trust. Write down how you checked. Write down who made it."
+
+"Then do that," said Pim, and closed her eyes again.
+
+So they did. For the rest of the summer, every time it rained, the counters of Cobb Hollow wrote their weather box the old way: cloud, disc, how long before the clover opened again afterwards. And next to it, a counter flew to the fence post and read the black lines on the jar, and wrote that down too, in the child's units, which they called jar-lines because nobody could agree how to say mm. At the end of the summer they laid the two side by side.
+
+The jar agreed with the weather box every time. When the box said rain, light, the jar said one or two. When the box said rain, heavy, the jar said eight, or ten, or once, during a storm in August that knocked the honeysuckle off the hedge, nineteen. The jar never once said it had rained when the disc said dry. And the jar knew things the box did not. It knew that the Tuesday shower had been bigger than the Thursday shower, even though both had been written down as rain, light. It knew that the storm in August had been nearly twice as bad as the storm in July.
+
+"It's better than the cloud," said the church tower bee.
+
+"It's different from the cloud," said Burnet, who had come round to the jar but could not quite bring herself to say so. "It says more."
+
+So in September Clary wrote a new line in the Cobb Hollow weather box, and Pim checked it, and it was written into the guide at the back, as a note to strip twenty-two. Rain jar, fence post by the oak. Made by the farmer's child. Checked against the weather box all summer, every rain. Agreed every time. Units: jar-lines (hers). Use it.
+
+On the last morning of the summer holidays, the child came down to the oak for the last time before school.
+
+She looked at the jar and wrote down the number. She looked at the door through her glass. She sat for a while with the red book on her knees. Then she took something out of her pocket and set it on the flat root of the oak, just below the landing board.
+
+It was a tin cup. It was a very small one, from a doll's tea set, the kind that comes in a box with a tin teapot and four tin saucers. It was painted white with a blue rim, and most of the paint had worn off, and it had a dent on one side.
+
+She set it down, the right way up, on the root.
+
+"That's for Pat," she said to the oak. "So he's got another one."
+
+Then she ran up the field, with the notebook bouncing on its string, and the bees did not see her again until spring.
+
+## Chapter 94: Dot
+
+Pat did not touch the tin cup for nine days.
+
+It labeled it, of course. That was the first thing it did, the morning the child left it on the root. It rolled up, looked at the cup through its lens for a long time from every side, and then stuck a small white label to the root beside it, not to the cup, because the cup was not Pat's yet. The label said: TIN CUP. WHITE, BLUE RIM, ONE DENT. LEFT BY THE CHILD (FARMER'S). WAITING.
+
+"Waiting for what?" asked Teasel.
+
+"For her to come back," said Pat. "In case she wants it."
+
+"She said it was for you."
+
+"Humans say things," said Pat. "Then they come back for them. I have seen it on kitchen tables. A great many times." The antennae bobbed. "I will wait nine days. That is how long a thing stays on the lost property shelf in a kitchen before it is anybody's."
+
+Nobody had ever heard of a lost property shelf in a kitchen, but nobody argued. On the tenth morning the child had not come back, and the cup was still there, a little dewy, with a ladybird asleep inside it. Pat waited for the ladybird to leave. Then it took the label off the root and wrote a new one and stuck it on the cup itself.
+
+It said: TIN CUP. PAT'S. THANK YOU.
+
+And then it took the cup away, down the sheep path to the ledger house, and did not explain what it was for.
+
+For the next week, Pat was very busy and very secretive, which nobody had ever seen before, because Pat was usually busy in the open. It spent its evenings in the corner of the copy room behind a screen of dock leaves that it had propped up with twigs. Sometimes there were small clinking noises from behind the leaves. Sometimes there was a long scraping noise, like tin on stone. Once there was a sharp ping, and then a silence, and then Pat's voice saying, quite quietly, "That is not where that goes."
+
+Pat asked for things. It asked politely, and always with a label already written.
+
+From the north wing builders, who had been Marjoram's builders once and still put the oak leaf on everything, it asked for a ring of wax the width of a pine needle. From the fence post colony it asked for a very short length of the old wire from the broken bit of fence, which they had been meaning to get rid of for years. From Teasel it asked for four buttons.
+
+"Buttons?"
+
+"There are buttons in the long grass by the gate," said Pat. "Where the farmer climbs over. He loses one most summers. They are in the Anything odd line." The lens whirred. "I need four that are the same size. I have found three. The fourth is in the nettles."
+
+Teasel found the fourth button in the nettles. It took her two mornings, and she got stung on the knee, which bees do not technically have, but it felt like it. She brought it back to the copy room and Pat took it behind the dock leaves without a word, and there was another long scraping noise, and then a click.
+
+From Clary it asked for a bead.
+
+"What kind of bead?"
+
+"A glass one," said Pat. "Round. Clear. About the size of a clover seed. There is a necklace in the Far Valley that broke on the pond path three summers ago. It is in their Anything odd line. Bryony wrote it."
+
+Clary sent a runner to the Far Valley. The runner came back with a bead.
+
+On the eighth evening, Pat moved the dock leaves aside.
+
+Behind them, on the copy room floor, was the tin cup, upside down. It sat on four farmer's buttons, two on each side, on axles made of a split grass stem that had been hardened in wax. On the front, where the dent was, Pat had set the bead, very carefully, in a ring of wax, so that it looked out like one round clear eye. On top, where the bottom of the cup had been, there was a single short piece of wire from the broken fence, bent into a curl at the end.
+
+It was smaller than Pat. A good deal smaller. It came up to about the bottom of Pat's tray.
+
+Everybody who was in the ledger house came to look at it. Burnet. Clary. Teasel. The church tower counter. Moss the Third, who happened to be down from Gorse Bank with the Wednesday copies. Pim was carried in from the stump in the chair so she could see.
+
+"What is it?" asked the church tower counter.
+
+"It is a helper," said Pat. "The ledger is very big now. There are a great many cups. I am an old tin robot and my wheels are stained green and one of them sticks on wet mornings." It looked at the cup on its four buttons for a long time. "I thought I should make something that could help with the cups. And learn the labels. In case."
+
+"In case what?" said Teasel, before she could stop herself.
+
+"In case," said Pat, and did not say anything else.
+
+Pim, in her chair, opened her eyes. "Does it work?"
+
+"I do not know," said Pat. "I have not tried."
+
+It rolled forward until it was right beside the little tin cup. It took a fresh label off its roll, and the sharpened hairpin from its tray. It wrote on the label for a long time, in its very best scratch, and nobody could see what it wrote. Then it reached out with one antenna and stuck the label on the side of the cup, below the bead, and smoothed it down with the polishing cloth, and checked the edges twice.
+
+The label said: DOT. HELPER. NEW. LABELED BY PAT.
+
+Nothing happened.
+
+Everybody waited. Pat waited longest, the way Pat always waited, completely. The light went orange through the door of the copy room, and then pink, and then grey. One by one the counters went home to bed. Burnet. The church tower bee. Moss the Third. Pim was carried back up to the oak. Clary stayed a while longer, and then she put a foreleg on the edge of Pat's tray, very lightly, and said goodnight, and went.
+
+Teasel stayed. She did not quite know why. She sat at the copy room table in the dark and watched the small tin shape on its buttons and the larger tin shape beside it.
+
+Some time very late, when the river was making its night noise and the owl in the alder had stopped, there was a sound.
+
+It was a small sound. It was a thin bright ting, like a spoon tapped very lightly on the side of a tin cup.
+
+The bead caught the last of the moonlight from the door. The curl of wire on top of the cup gave a tiny quiver. And then, slowly, with a squeak from one of the buttons, the cup rolled forward the width of a pine needle, and stopped, and turned its bead up toward Pat.
+
+"Hello," said Pat, very quietly.
+
+"Ting," said Dot.
+
+In the morning, in the Anything odd line, Teasel wrote: The tin cup started moving in the night. Pat labeled it first. Nobody knows how. She showed it to Pat before she showed it to anyone else, and asked if that was right, and if there was anything else she should put.
+
+Pat read it for a long time. Then it took the hairpin and added one line underneath.
+
+Same as me.
+
+## Chapter 95: Labeled Twice
+
+Dot could not talk. That was the first thing everyone found out. It could roll, and it could turn, and it could make the ting, and it could make the ting in a lot of different ways, short or long or two at once or a sort of rising one that meant, as far as anybody could tell, "What is that?" But it could not say words.
+
+It could write, though. That was the second thing.
+
+Pat gave it a hairpin on the first morning, a short one, sharpened, that fitted into a little slot Pat had made in the wax ring around the bead. And a small roll of labels, cut down from Pat's own roll to fit. And then Pat began, very slowly and very patiently, to teach.
+
+"First," said Pat, on the stump, in the morning sun, with a row of young counters watching and pretending not to, "we label the cup before it is filled."
+
+It took an empty cup from the tray and set it down in front of Dot. Dot looked at it with the bead for a long time. Then it rolled up, and reached out with the hairpin, and wrote on a label, and stuck it on.
+
+The label said: CUP.
+
+"Good," said Pat. "That is true. What else is true about it?"
+
+Dot looked at the cup again. Ting. It wrote another label and stuck it under the first one. EMPTY.
+
+"Yes. And?"
+
+A long pause. Ting, rising. Then, slowly: CLEAN?
+
+"You may look inside and check," said Pat. "Then you will not need the question mark."
+
+Dot looked inside. It took the label off, very carefully, and wrote a new one. CLEAN.
+
+Pat made the kettle noise. It was a short one, but everybody on the stump heard it.
+
+Dot learned fast. By the end of the first week it could label a cup before and after, the way Pat always had, and it never once forgot to write who weighed it. By the end of the second week it was helping Teasel match the sealed cups on the high shelves to their pages, which was slow, careful work, and it was very good at it, because it was small enough to roll right to the back of the shelf where the oldest cups were. It brought them out one at a time and set them on the table with a ting.
+
+The trouble was that Dot labeled everything.
+
+It labeled the cups. It labeled the shelves. It labeled the table, TABLE (COPY ROOM), and the doorframe, DOOR, and the step, STEP (MIND IT). It labeled the stump. It labeled the willow root, ROOT (THIRD) (RIVER CAME HERE), which everybody agreed was actually very useful. It labeled Burnet while she was asleep in the sun, BURNET (ASLEEP), and when Burnet woke up she was so offended that she did not speak to Dot for a whole afternoon, until she realised that she had in fact been asleep, and that it was true, and that it was written down.
+
+It labeled Pat. It did it on the third morning while Pat was polishing the tray, very quietly, from behind. The label said: PAT (OLD) (POLISHED) (MINE).
+
+Pat noticed eventually. It rolled round in a slow circle, trying to read its own back, and could not, and asked Teasel. Teasel read it out. Pat was quiet for a long moment.
+
+"The middle word is right," it said finally. "I polished this morning." And it left the label on.
+
+It was the fourth week when Dot made its first mistake.
+
+It was a small one. Teasel found it, by accident, matching cups to pages in the copy room. A sealed cup from the Hilltop page, week nine, said HILLTOP, LIME, WEEK 9, 5. In Dot's scratches, very neat. But the Hilltop page for week nine said 6. And when Teasel looked more carefully, there was another Hilltop cup on the next shelf along, week ten, that said 6 too, also in Dot's scratches.
+
+Two labels. Two cups. Somewhere, the numbers had gone the wrong way round.
+
+Teasel turned to say something about it, and found that Dot was not there.
+
+It was not on the shelf. It was not by the table. It was not on the stump, or by the willow root, or at the door. Pat had not seen it. Clary had not seen it. Burnet said she had heard a ting from somewhere near the dock leaves behind the stump, quite a small sad ting, about an hour ago.
+
+Teasel went to the dock leaves.
+
+Dot was under one. It was not counting anything. Its bead was pointed at the ground and its curl of wire had gone completely flat.
+
+Teasel sat down on the grass beside it. She did not say anything for a while. Then, because it was what Pat had done, she waited. She waited the way Pat waited, with nowhere else to be, until she could hear the river and the clover and a sheep somewhere up the field pulling grass.
+
+"I did this," she said at last. "Under one of these. The exact same leaf, I think. In my second week."
+
+Ting. Very small. Rising.
+
+"A leaf blew across the scale at the allotments," said Teasel. "And I read the seed too soon. I was a quarter out. I thought I'd ruined the whole ledger. I thought ninety-one hives were going to find out." She looked at the dock leaf. "They did find out, actually. All of them. Because I told them."
+
+The bead turned up, just slightly.
+
+"Shall I show you what we do?" said Teasel.
+
+She went back to the copy room, and Dot came with her, slowly, on its buttons, a little behind. Teasel took down the two Hilltop cups and set them side by side on the table. Then she went to the old shelf in the corner, the one with the silver-grey folders, and found the one she was looking for, and opened it, and laid it next to the cups.
+
+There it was. Comb patched at rims. Measurement does not count. Asked to rerun. One straight line through the old number, so you could still read it.
+
+"That's Juniper," said Teasel. "She ran this house. She crossed out more numbers than anybody."
+
+Dot looked at it for a long time with its bead.
+
+Then it rolled up to the first Hilltop cup. It took its hairpin out of its slot. It did not take the label off. It drew one line through the 5, very straight, not too hard, so that anybody could still read it. Next to it, it wrote 6. Then it rolled to the second cup and did the same the other way round. Then it took out a fresh label and wrote on it for a long time, very slowly, and stuck it to the table between the two cups.
+
+It said: SWAPPED. MY MISTAKE. DOT.
+
+Teasel read it and felt something warm and odd in her thorax, like clover honey in the cold.
+
+"Good," she said. "That's how."
+
+Pat came in a little later with the evening's cups on its tray, and stopped in the doorway, and looked at the two crossed-out labels and the note between them for a long time with its lens. Then it rolled forward and took a label of its own off its roll, and wrote on it, and stuck it on the top of Dot's cup, just beside the curl of wire.
+
+It said: CHECKED.
+
+Dot made a long, wavering ting. It was not quite a kettle. But it was going in the right direction.
+
+## Chapter 96: The Whole Ledger, Aloud
+
+It was Clary's idea, in the end, though she said afterwards that it had been in the ledger house for years waiting for somebody to say it.
+
+She said it in the spring, on the stump, when the copy room was finally finished after the flood and every rebuilt page was back on the shelf with its label: COPY, and where from, and who. She stood in the doorway looking at the long rows of folders, the silver ones and the brown ones and the new pale ones, and she said, "We've never read it."
+
+"We read it every day," said Burnet.
+
+"We read pages," said Clary. "We read the week. We read the bit we need. Nobody's ever read the whole thing. From the start. All the way through." She turned round. "We nearly lost six hundred pages last autumn, and I couldn't have told you what was on most of them until we went looking. I'd like to know. I think everybody would."
+
+"It would take forever," said the church tower counter.
+
+"It would take one night," said Pat, from the floor by the table. It had been listening with its lens half-shut, the way it did now on warm afternoons. "If every hive sent a reader. And every reader read one shelf. And nobody stopped to argue." The antennae bobbed. "That last part is the difficult part."
+
+So they picked the shortest night of the year, because that was the warmest, and because it was the night before the dawn after the June full moon, when every hive in the ledger would start the week together the way they had every summer since the Great Rerun. They sent word up the river and over the ridge and up the hill and across the bog, and down to the salt marsh, and out to the Far Valley, and to the lighthouse, which had finally sent a page. They asked each hive to send one reader. Most of them sent three. Gorse Bank sent eleven, because Moss the Third said she could not choose, and that it was rude to ask.
+
+They did it on the landing board of Cobb Hollow, because that was where the door was.
+
+On the evening, the counters carried the folders up the sheep path from the ledger house, shelf by shelf, in a long slow line, the way they had once carried pages down to the meadow. They stacked them along the root of the oak under bark covers in case of dew. Pat carried the first page, in its wax case, on the tray, with the polishing cloth over it, and set it on the landing board at the very front. Dot carried the guide, which was far too big for it, so it was really Dot pushing the guide very slowly up the path while Teasel held the other end.
+
+Pim came in the chair. Four young bees from Gorse Bank carried her, and set her at the edge of the landing board where she could see the door, and somebody tucked the scrap of old sock round her. She looked at the folders stacked along the root for a long time. Then she said, "Well. Get on, then," and everybody did.
+
+The glow-worms came at dusk. Nobody had asked them. They lived in the long grass at the bottom of the sheep field, and they had been written down in the Anything odd line every June for as long as there had been a line, and perhaps they had heard. They climbed up the roots of the oak one at a time, and settled along the edge of the landing board, and lit up, so that every page had a small green light beside it.
+
+Clary read the first page.
+
+She read it through the wax, bending close, because the scratches were tiny and old and the bark had gone the color of weak tea. She read how many loads of nectar had come in each hour, and who had brought them, and where from. She read that the clover bees brought back more per trip than the lime tree bees, but the lime tree bees made more trips. She read that if it rained in the morning, nobody brought back much of anything.
+
+Then she stopped, and read the last line again to herself, and started to laugh, and had to stop and start again.
+
+"And also," she read out, "that Bramwell takes a nap every afternoon behind the drone comb, and nobody has ever noticed."
+
+The landing board went up in a buzz so loud that two of the glow-worms went out in surprise and had to light again.
+
+After that they read straight on.
+
+They read the first rules, and the standard comb with the oak leaf in the corner, and the first fair, where a beetle fell off a leaf. They read the dry year and the weather box and Marjoram's black disc. They read the blue field across the river. They read the new counters' first tests, and Juniper's first crossing out, and Marjoram looking guilty, and the landing board laughed again, though not as loud, because some of them had cups for Juniper on the shelf.
+
+A Highfold reader came forward with slate moss and read Highfold's rounds in bilberries and then, more slowly, in low-valley units, and read out round twenty-three with its line through it, as it was. A Gorse Bank reader read the painted boxes and the morning numbers and both columns and Yarrow's four points, with her name. A Hilltop reader read the winter page. The minuses and the pluses. Sixty-four cups out, ninety-six cells. And the same line again, the other way round, as a plus, on the Hilltop side.
+
+Around midnight they reached the Great Rerun. A Millrace reader read it, because Bettony had counted in it, and the glow-worms leaned closer. Two hundred and twenty-four combs. Thirty-two hives. Seven days. The old scale with honey on the seed. Our scale. Our mistake. When she finished, nobody said anything, and then Pim, very quietly, from the chair, said, "That's the four," and somebody on the far end of the board who had been very young at the time said, "That's the four," back.
+
+They read the heron. Eleven bees wrote down the heron, and the reader read all eleven, in eleven different spellings.
+
+The short night went on. Readers came and went. Burnet fell asleep against a folder of Stoneleigh pages around two in the morning and Dot rolled up and labeled her, BURNET (ASLEEP) (AGAIN), and nobody had the heart to take it off. The church tower counter read the church tower years in her clipped voice, which everybody agreed was exactly the right voice for them. A salt marsh reader came forward with a copy of a copy of a strip of seaweed, and read out Wrack's two weeks, four and three-quarters and then five, crab and then same crab. When she read Edgar's name, the salt marsh bees at the back stamped their feet on the bark.
+
+Then they were into the newer pages, the ones some of the readers had written themselves.
+
+Teasel read the flood. It had fallen to her because she had counted the third pile twice. She read the river at the third willow root, and the mud line two pine needles and a bit, and the two hundred and six pages that turned to mud. She read where every one of them had come back from. Gorse Bank. The mill loft. The bean packet. A hollow stem. Pat's cups. She read Pim's page. LOST. WHAT WE KNOW. And then the line underneath, in the same shaking scratches, that said a copy had been found.
+
+She read her own allotment page from her second week, too. She had not planned to. It was just next in the folder. Five and a half, with one line through it. Five and a quarter. Leaf blew across the scale. My mistake. Her name.
+
+Nobody laughed, and nobody made a fuss. The reader after her just took the next folder, and Teasel found that this was exactly what she would have wanted, if anybody had asked.
+
+They read the rain jar in jar-lines. They read the child (farmer's), and the red book, and the glass, and hello, Pat, and she put me straight. They read the nine days of the tin cup on the root, and the button in the nettles, and the bead from the Far Valley, and the night the cup started moving. The same as me. They read two Hilltop labels swapped and crossed out, with a note between them in very small scratches that said, MY MISTAKE. DOT. Dot made a long ting that went right up at the end, and kept its bead pointed straight ahead, and did not hide under anything.
+
+The sky over the ridge went from black to dark blue, and then to grey, and the glow-worms began to go out one by one and climb back down into the grass. The last folder was the thinnest. It was this week's. It had only one page in it, and the page was empty, apart from the top line, where Clary had written the date the evening before and nothing else.
+
+Clary looked at it. Then she looked around the landing board. At Pim in her chair, with her eyes closed. She was awake, though, and had been the whole time. At Burnet, still asleep with her label on. At the readers from ninety-two hives sitting in rows along the root and the board and the lowest branch. At Teasel. At Dot. At Pat, who was beside the first page in its case, exactly where it had been all night, and whose tray had a small wet spot of dew on it that it had not yet polished off.
+
+"Who wants to write it?" said Clary.
+
+Nobody answered for a moment. Then Pat rolled forward. It did not take the hairpin. It nudged Dot, very gently, with the edge of the tray.
+
+Dot rolled up to the page. It took the hairpin out of its slot. It looked at the page for a long time with its bead. Then it began to write, slowly, in its very best scratches, which were now nearly as good as Pat's.
+
+When it had finished, Teasel read it out, because Dot could not.
+
+"Read the whole ledger aloud on the landing board. Every page. Every hive sent a reader. Glow-worms came, not asked. Nobody argued except twice. Burnet asleep. Weather: clear, warm, dew at dawn. Forage: none, it was night." She paused. "Anything odd: nothing. It was all exactly what it said."
+
+Then, at the bottom, two names. Dot, Cobb Hollow. And under it, in a different hand, older and a little shaky, with very small, very neat scratches, Pat had added its own.
+
+The sun came up over the ridge. It caught the long green line on the door of Cobb Hollow and ran along it, all the way across and round onto the frame, and lit the old oak leaf at the top, in its wax the color of weak tea. Down in the sheep field, the jam jar on its stick by the fence post was full of light. Somewhere up the river, at Millrace, the biggest slate in the valley was turning gold. And all along the root of the oak, counters from ninety-two hives were standing up and stretching their wings, because it was the dawn after the June full moon, and the week was starting, and there were combs to weigh.
+
+Pat made the kettle noise.
+
+It made it softly at first, and then a little louder, and then it kept on making it, the way it had once on an evening on this same landing board, long ago, beside a bee named Tamsin. Beside it, Dot made a long bright ting, and held it, and held it, until the two sounds ran together. It sounded a lot like a kettle and a cup on the same tray.
+
+Clary picked up an empty cup from the tray. It had a label on it already, in two hands, one old and one new.
+
+CUP 1 (EMPTY) (CLEAN). FOR THE NEXT ONE. START WITH THE FENCE POSTS.
+
+She set it on the edge of the landing board, where the next young bee to stop and read the door would find it. Then she flew off along the fence toward the clover, counting under her breath, with the morning just starting behind her.
