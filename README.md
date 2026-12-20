@@ -470,16 +470,568 @@ Velour Thrapp was quietly replaced as Head of Accounts at Stoneleigh Ridge. Her 
 
 Bramwell still took naps. Everyone knew about them now. Tamsin had added a note to the ledger: "Senior forager, east wing. Rest period, approximately forty minutes each afternoon. Productivity per waking hour: excellent."
 
-And Tamsin, who was by then nearly a season old, which is very old for a worker bee, spent most of her days on the stump by the river, teaching young bees from every hive in the valley how to count fence posts, and balance a sycamore scale, and write down the number that made them look worse.
+And Tamsin, who had turned out to be one of the long-lived winter bees and came through the cold months with the cluster, spent most of her days on the stump by the river, teaching young bees from every hive in the valley how to count fence posts, and balance a sycamore scale, and write down the number that made them look worse.
 
-On one of her last evenings, she sat on the edge of the stump watching the light go orange over the meadow. Pat rolled up beside her, its tray shining, its little wheels stained green from the summer.
+On one evening late that spring, she sat on the edge of the stump watching the light go orange over the meadow. Pat rolled up beside her, its tray shining, its little wheels stained green from the new grass.
 
 "Tamsin," said Pat. "I have made you something."
 
 On the tray was a single cup with a lid. The label said, in Pat's smallest, neatest scratches: COBB HOLLOW, CLOVER, FIRST DROP OF THE SEASON. RERUN ANY TIME.
 
-"You kept that since spring?"
+"You kept that since last summer?"
 
 "I label things so they can be found later," said Pat. "That is the point of labels."
 
 Tamsin laughed, and the kettle noise started up, very softly, and the two of them sat there together, the bee and the butter robot, while across the valley, in oak trunks and stone walls and church towers and hollow fence posts, a great many bees wrote down a great many small numbers, every one of which anybody could rerun.
+
+## Chapter 13: Book Two, The Dry Year
+
+The second summer of the open ledger started with no rain at all.
+
+It did not rain in May. It did not rain in June. The river by the meadow shrank until the stones in the middle stuck up like the backs of sleeping sheep, and the clover patch below Cobb Hollow turned the color of toast. The lime tree held on, because its roots went deep, but the flowers on it were small and stingy, and the foragers came home with half loads and sore wings.
+
+Tamsin went down to the stump every morning to read the new pages. Nine hives had joined the ledger by then, and three more were learning to build standard combs. Every page told the same story. Everything was down.
+
+"Cobb Hollow, four and a quarter," read Fennick over her shoulder. "Last year we were six and three-quarters. That's terrible."
+
+"It's dry," said Tamsin. "Everyone's down."
+
+"Stoneleigh's only down to five and a half."
+
+"Stoneleigh has the lavender, and somebody across the lane has been watering it with a can. Pat saw the can."
+
+From the grass, Pat raised one antenna. "Green," it said. "With a dent in the spout. I have labeled it."
+
+"You labeled the watering can?"
+
+"I labeled a cup with a note about the watering can," said Pat. "The can belongs to a human. I did not want to cause trouble."
+
+The trouble came anyway, from Councillor Ottoline.
+
+She arrived at the stump in a mood, which for Ottoline meant her antennae were pointing forward like two small spears. "Worker Tamsin. The ledger says we are worse than last year. The foragers are reading it. Morale is in the drone comb."
+
+"We are worse than last year," said Tamsin. "It hasn't rained."
+
+"Then the ledger should say that."
+
+Tamsin opened her mouth to argue and then shut it again. She looked at the page. It had the hive name, the comb mark, the honey, the forager-hours, the wingbeat. It had a little box for weather, and in the box someone had scratched "dry," and in last year's box someone had scratched "nice."
+
+"You're right," she said.
+
+Ottoline blinked. She had come prepared for a much longer conversation.
+
+"Comparing this June to last June doesn't tell us much," Tamsin went on. "Half the difference is the rain. If we want to know whether we're doing well or badly, we should compare ourselves to hives that had the same weather in the same week. And the weather box needs to say more than 'nice.'"
+
+"How much more?"
+
+"Days since rain. How warm it was at noon. How far the foragers had to fly to find anything open. Whether anyone was watering anything." She glanced at Pat. "With a can."
+
+"Green, dented," said Pat.
+
+Ottoline looked at the page for a long moment. "So we're not worse."
+
+"We're worse than we were. We might not be worse than we should be. Those are two separate questions, and the ledger only answers the first one right now."
+
+"Then fix it," said Ottoline, "before the east wing starts a rebellion."
+
+## Chapter 14: The Weather Box
+
+Fixing it took most of June.
+
+The first idea was to keep a single weather bee at the stump who would write down the weather for the whole valley. That lasted two days, until the church tower colony pointed out that their tower was on a hill and caught the morning sun an hour earlier than anyone else, and the allotment hives pointed out that somebody on the allotments ran a sprinkler on Thursdays.
+
+"So everyone has their own weather," said Fennick.
+
+"Everyone has their own weather," said Tamsin. "That's fine. They just have to write it down the same way."
+
+She made a new weather box with five lines. Days since rain. Warmth at noon, measured by how long a bee could sit on a flat stone before she had to move. Distance to the nearest open flower, in fence posts. Any watering, sprinkling or other help from humans. And one line at the bottom that just said "Anything odd," because Bramwell insisted.
+
+"There's always something odd," he said. "Wasps. A dog. A fox in the hedge. If you don't give bees a place to write it, they'll put it somewhere worse."
+
+The stone-sitting test caused the most argument. The allotment bees said they had sat on their stone for nine counts. The church tower bees said six. When Hollis from Stoneleigh flew around to check, it turned out the allotment bees had been using a stone in the shade.
+
+"It's the same stone we always use," said the allotment counter, a very earnest young bee named Dace.
+
+"It's under a rhubarb leaf," said Hollis.
+
+"It's a nice stone."
+
+"It's a cold stone."
+
+In the end Marjoram from the north wing solved it. She pressed a small, flat wax disc for every hive, all the same thickness, and painted them black with charcoal from an old bonfire. Each hive set its disc in full sun at noon, and the counter timed how long it took the wax to go soft under a foreleg's press.
+
+"Everyone gets the same disc," said Marjoram. "Everyone puts the leaf on."
+
+"Why does the disc need a leaf?" asked Dace.
+
+"Because it's one of ours," said Marjoram, and that seemed to settle it.
+
+By July the weather box was full on every page. The ledger got wider. Pat had to add a second row of cups to its tray to carry the discs back and forth, and was very quiet for a day while it rearranged everything.
+
+"Is the tray all right?" Tamsin asked.
+
+"The tray is fine," said Pat. "The tray has never been better. It is merely more crowded than I am used to." It paused. "I have moved the margarine to the back."
+
+When the new pages were done, Tamsin laid them out side by side. Cobb Hollow, four and a quarter, nineteen days since rain, disc soft in five counts, nearest flowers at eleven fence posts. Stoneleigh, five and a half, nineteen days since rain, disc soft in five counts, nearest flowers at two fence posts, watering, green can.
+
+"So it's the distance," said Fennick slowly. "They're closer to water and closer to flowers. We're not lazy. We're just far."
+
+"For this week," said Tamsin. "Under these conditions. Yes."
+
+Fennick flew straight back to the east wing to tell everyone. Tamsin heard later that there had been dancing.
+
+## Chapter 15: Gorse Bank
+
+In July a new hive asked to join.
+
+They were called Gorse Bank, and they lived in a hollow bank of yellow gorse on the far side of the ridge, in the next valley over. Their delegate was a bright, quick bee named Saffi, who arrived at the stump with a polished standard comb, oak leaf and all, and a single page of results.
+
+"Twelve," said Saffi. "Gorse Bank is a twelve."
+
+Every bee around the stump stopped what she was doing. Twelve was enormous. Twelve was nearly double what Stoneleigh managed in a good week.
+
+"In a drought?" said Hollis.
+
+"Gorse doesn't mind a drought," said Saffi. "Gorse doesn't mind anything. It's very stubborn."
+
+Tamsin took the page and read it. It was neatly written. It had the comb mark. It had the honey per comb. It had a forager-hours line and a wingbeat line, and the weather box was filled out with lovely clear marks.
+
+It had one date.
+
+"Where are the other weeks?" Tamsin asked.
+
+"That's the week," said Saffi. "That's our result."
+
+"The rules say four weeks averaged."
+
+"Oh, we did four weeks," said Saffi cheerfully. "That was the best one."
+
+Tamsin felt a very familiar feeling crawl up the back of her antennae. She looked at Hollis. Hollis looked very much like a bee trying not to say "I told you so" about something that hadn't even happened to her.
+
+"Could we see the other three?" Tamsin asked.
+
+Saffi's face fell slightly. "They're not as good."
+
+"That's fine."
+
+"They're really not as good. One of them we had a badger."
+
+"That's what the 'Anything odd' line is for," said Bramwell, who had come down to the stump to sit in the sun and was delighted to be proved right.
+
+Saffi did not have the other three weeks with her. She said she would bring them next time. She flew back over the ridge, and Tamsin sat down at the stump and thought for a long time.
+
+"They're not lying," she said finally to Pat. "I don't think they are. I think they honestly thought the best week was the one that counted."
+
+"It is a common mistake," said Pat. "Many humans put only their best butter on the table. The rest stays in the fridge." The lens whirred. "But the fridge butter is still butter."
+
+"So how do we stop it happening again?"
+
+Pat thought. "Labels," it said. "If every week gets a cup, and every cup gets a label, then a missing cup is easy to see. An empty space on the tray is very obvious. I would notice immediately."
+
+Tamsin looked at Pat's tray, with its two neat rows of cups, every one labeled.
+
+That evening she wrote rule eighteen.
+
+18. Every week of a run goes on the page, including bad ones. A page with weeks missing is marked incomplete, and incomplete pages do not count for the fair.
+
+Under it, in smaller scratches, she added: "Badgers go in the Anything odd line."
+
+## Chapter 16: The Missing Weeks
+
+Saffi came back a week later with the other three weeks. They were seven, six and a half, and two.
+
+"The two was the badger," she said, a bit pink in the antennae.
+
+"So your four-week average is about six and three-quarters," said Tamsin, doing the sums on the bark. "That's really good for a drought. That's better than us. That's better than Stoneleigh."
+
+Saffi stared at the bark. "It's not twelve."
+
+"It's real, though. And look." Tamsin pointed at the forager-hours line. "Your nectar per forager-hour is the best in two valleys. Gorse is close to you and it doesn't care about rain. And your honey per megawatt of wingbeat is excellent, because your bees barely have to fly. That's worth knowing."
+
+"Our council wanted twelve."
+
+"Our council wanted nine once," said Tamsin. "It passes."
+
+Saffi went off to talk to Hollis, who it turned out had been through almost exactly the same thing with the Stoneleigh council the year before. Tamsin watched them sitting together on the edge of the stump, Hollis's scarred wing folded, Saffi nodding very hard.
+
+Pat rolled up beside her.
+
+"I have a confession," said Pat.
+
+"Go on."
+
+"When the twelve came in, I made a cup for it. GORSE BANK, WEEK 3, TWELVE." The antennae drooped. "Then I made three empty cups next to it with question marks. I put them on the tray where Saffi could see them. I think that may have been rude."
+
+"Did she see them?"
+
+"She looked at them for a long time."
+
+Tamsin laughed. "I think that might be why she came back."
+
+Pat's antennae went back up, slowly. "Then I will keep doing it," it said. "Politely."
+
+From then on, every new hive that sent a page to the ledger found, on Pat's tray, a row of labeled cups for every week of their run. If a week was missing, the cup sat there empty with a little question mark on it, and nobody ever had to say anything at all.
+
+## Chapter 17: How to Count a Drone
+
+The drone argument started, as most arguments in Cobb Hollow did, in the east wing.
+
+"Why do the drones count?" said a forager named Burdock, very loudly, at the evening landing-board gathering. "They don't forage. They don't make honey. They don't build comb. They sit on the comb and eat and then fly off in the afternoon to show off."
+
+"They don't show off," said a drone named Lorrimer, who was sitting nearby, eating. "We're going to the drone gathering. It's very important. For the hive."
+
+"You come back hungry and complain about the wind."
+
+"The wind is terrible up there."
+
+Tamsin had heard this argument many times, but this time it had a ledger in it. The ledger had a line for honey per bee. It divided all the honey a hive made by all the bees in the hive. And Cobb Hollow had a lot of drones that summer, because the Queen liked them.
+
+"If we didn't count the drones," said Burdock, "our honey per bee would be much better."
+
+"If you didn't count the drones," said Lorrimer, "there wouldn't be a next year."
+
+Tamsin took it to the stump, where it turned out every hive had a version of the same argument. Stoneleigh barely kept any drones and so had good honey per bee. The church tower colony kept loads, for reasons they described as "traditional." Gorse Bank had a drone line on their page that just said "some."
+
+"Some isn't a number," said Tamsin.
+
+"Our drones move around a lot," said Saffi. "It's hard to count them. They don't stay still."
+
+The discussion went on for three evenings. Bramwell suggested counting drones as half a bee. Lorrimer suggested counting them as two bees, on account of being larger. Marjoram suggested counting them as zero bees and also not feeding them, which was a joke, though not entirely.
+
+In the end Tamsin did what she had started to do with most problems. She made two lines.
+
+"Honey per worker," she said. "That's foragers and house bees and nurses and builders. That tells you how hard the workers are working. And then honey per whole hive, drones and all. That tells you what it costs to keep a hive going, everyone included."
+
+"Which one's the real one?" asked Burdock.
+
+"Both," said Tamsin. "They answer different questions. You can't pick a favorite and then say it's the only one."
+
+Burdock grumbled, but Lorrimer looked so pleased that he nearly stopped eating.
+
+The harder part was counting the drones at all. They would not hold still. Pat solved it, sort of. It rolled to the drone comb at dawn, when the drones were all asleep, and gave each one a tiny paper label on its back.
+
+"Is that necessary?" Tamsin asked.
+
+"It is the only way to be sure," said Pat. "I have counted forty-six drones. Two of them woke up and asked what I was doing. I said I was a ledger."
+
+"What did they say?"
+
+"One of them said, 'All right,' and went back to sleep. The other one said, 'Am I in trouble?'"
+
+"Is he?"
+
+"No," said Pat. "He is drone thirty-one."
+
+## Chapter 18: The Blue Field
+
+In August, a farmer on the far side of the river sowed a whole field with something new.
+
+Nobody in the valley had seen it before. It had fuzzy, curling stalks and flowers in clusters the color of a summer sky, and the smell of it came across the water in the mornings like a bell ringing. The first bee to find it was a forager from the church tower colony, which was the only hive close enough. Their tower stood on the hill just above the river, and from there the blue field was a short hop across.
+
+For everyone else, it was much too far. Cobb Hollow's foragers tried it once and came back so tired that two of them had to be carried in by house bees. Stoneleigh tried twice and gave up. Gorse Bank, on the far side of the ridge, never even saw it.
+
+Within two weeks the church tower colony's page in the ledger went from five to fourteen.
+
+There was uproar at the stump.
+
+"That's not fair," said Burdock, who had come down specially to say so. "They've got a magic field."
+
+"It's not magic," said the church tower delegate, a lean, clipped-voiced bee named Wren. "It's phacelia. The farmer told the dog. The dog told a crow. The crow is very indiscreet."
+
+"Fourteen," said Saffi faintly. "That's more than twelve."
+
+Tamsin read the page three times. Every week was there. The weather box was filled in. The standard comb had the leaf on it. Marjoram had checked the comb herself. Hollis had weighed the samples. Pat had carried them, labeled twice. There was nothing wrong with the fourteen at all.
+
+"So what do we do?" said Fennick. "Do we take it off the ledger?"
+
+"No," said Tamsin. "It's true. They really are making fourteen."
+
+"But it makes everyone else look bad."
+
+"It makes everyone else look like they don't have a blue field," said Tamsin. "Which they don't."
+
+She thought about it for the rest of the day, and Pat rolled beside her on the sheep path, tray clinking.
+
+"The fourteen is real," said Pat, "and the four is real. But they are not the same kind of real."
+
+"What do you mean?"
+
+"If I put salted and unsalted butter on the same tray with the same label, someone would be very confused at breakfast," said Pat. "They are both butter. But the label should say which."
+
+Tamsin stopped walking.
+
+The next morning she added a new line to every page in the ledger, at the very top, above the comb mark. It said "Forage reachable this week," and under it each hive listed every kind of flower its foragers could actually get to and bring back from.
+
+When the church tower page said "phacelia, blue field, three fence posts across the river," everybody could see at once where the fourteen had come from. And when the Cobb Hollow page said "clover (brown), lime (small), hawthorn (over)," everybody could see why it was four.
+
+"So you can only fairly compare hives that can reach the same flowers," said Wren, reading it.
+
+"You can compare anyone," said Tamsin. "You just have to read the top line first."
+
+Wren nodded slowly. Then, a little stiffly, she said, "If anybody wants to come and measure the phacelia with us, they can. We've got a spare standard comb. We'll put it on the tower."
+
+"Why would you do that?" said Burdock suspiciously.
+
+"Because then the fourteen is yours to check," said Wren, "and nobody can say we patched it."
+
+## Chapter 19: Pat's Machine
+
+By late August the ledger had grown to sixteen hives, and Pat's tray had grown to four rows of cups. Every evening the little robot rolled the route, which now went down the sheep path, along the hedge, up the stone wall, over the ridge to Gorse Bank, and across the river stones to the church tower, which was very hard on its wheels. Every evening it came back with sixty-odd cups, each labeled twice.
+
+It was starting to fall behind.
+
+"I have a solution," Pat announced one morning.
+
+It had been working on something behind the oak for a week. It wheeled it out with great ceremony. It was a contraption about the size of Pat itself, made of a cotton reel, two clothes pegs, a strip of bark, a bent hairpin and a lot of string. At one end there was a slot. At the other end there was a stack of little paper labels.
+
+"This," said Pat, "is a labeling machine. You put the cup in the slot. You turn the reel. The hairpin scratches the label, the pegs press it on, and the cup comes out the other side. Labeled. Once." The antennae dipped. "I will still label it the second time myself. I am not a monster."
+
+"That's amazing," said Fennick.
+
+"Let's try it," said Tamsin.
+
+Pat put the first cup in the slot. It turned the reel. The hairpin scratched. The pegs pressed. The cup came out the other side with a label on it that said COBB HOLLOW, WEEK 2, CLOVER.
+
+Everyone cheered. Pat made the kettle noise.
+
+The second cup came out with a label that said COBB HOLLOW, WEEK 2, CLOVER.
+
+"Oh," said Pat.
+
+"That one was Stoneleigh," said Tamsin.
+
+"Yes." Pat turned the reel backwards. Something inside went clunk. The third cup went in and did not come out. The string tightened. The pegs snapped shut on nothing. The bark strip curled up like a startled caterpillar. The stack of labels fell over and blew across the landing board in the breeze, and four of the house bees spent the next half an hour chasing them.
+
+Pat looked at the machine for a long time.
+
+"It is jammed," it said finally.
+
+"We can fix it."
+
+"It labeled the wrong cup," said Pat. "That is worse than jamming. A jammed machine you can see. A wrong label you might not see for weeks." Its lens had gone very dim. "If I had not checked, Stoneleigh's honey would have gone on our page."
+
+Tamsin sat down next to it on the landing board.
+
+"But you did check," she said. "You check everything twice. That's why we caught it on the second cup. If you'd trusted the machine, we'd never have known."
+
+Pat thought about this.
+
+"So the second label is the important one."
+
+"The second label is the one that catches the first label being wrong," said Tamsin. "That's what makes it important."
+
+Pat spent the next three days rebuilding the machine. The new version was smaller. It had a little window cut into the side so that you could see which label was in the slot before the pegs came down, and it would not press a label until somebody had looked through the window and pulled a string that said "checked." It was slower than the first version. It was faster than Pat alone. It never put the wrong label on a cup again.
+
+Pat painted a tiny oak leaf on the side of it.
+
+"Marjoram said everything of ours gets a leaf," it said.
+
+## Chapter 20: The New Counters
+
+The other problem with sixteen hives was that Tamsin could not read sixteen pages every morning and still have time to think.
+
+"You need help," said Bramwell. He said it while lying in the sun on the stump, which somewhat undercut it, but he was right.
+
+So in September Tamsin started a counting school.
+
+It met every morning on the flat part of the stump, after the dew had burned off. Each hive could send one young bee. The first class was six: Dace from the allotments, Wick from Stoneleigh, a tiny serious bee from Gorse Bank named Pim, a church tower bee called Tansy, a hedge colony bee who would only say her name was "Hedge Four," and Juniper from Cobb Hollow, who had hatched that summer and had already counted every leaf on the lime tree twice.
+
+"The first thing," said Tamsin, on the first morning, "is that we're going to count fence posts."
+
+"Why?" said Pim.
+
+"Because everybody can see them, and if you get it wrong, someone else can check."
+
+They counted the fence posts between the oak and the clover patch. Dace got forty. Wick got forty-two. Juniper got forty-one. Hedge Four got thirty-nine and then admitted she had stopped halfway to talk to a ladybird.
+
+"So who's right?" asked Tansy.
+
+"Let's go and count again," said Tamsin. "All of us, together, out loud."
+
+They flew the fence line together. The leaning post turned out to be the problem. Dace hadn't counted it because it was nearly flat. Wick had counted it twice because it looked like two posts from the side.
+
+"Forty-one," said Tamsin, when they got back. "But you all learned something more useful than forty-one. You learned that the hard part isn't counting. It's agreeing about what counts."
+
+Pim wrote this down very seriously on a scrap of bark. Tamsin tried not to laugh.
+
+Over the next weeks she taught them everything. The sycamore scale. The black wax discs. The weather box, including the Anything odd line, which Bramwell came specially to explain, at length. How to read the forage line before anything else. How to fill in a bad week without trying to make it look good. How to spot a cup with no second label.
+
+"What do we do if a hive's number looks too good?" asked Wick one morning. She remembered the patched comb better than anyone.
+
+"You ask to rerun it," said Tamsin.
+
+"What if they say no?"
+
+"Then you write down that they said no," said Tamsin. "In the Anything odd line."
+
+"What if it's our own hive?" asked Juniper quietly. "What if our number looks too good, and it's us?"
+
+Tamsin looked at her for a long moment. It was the question she had hoped somebody would ask.
+
+"Then you ask to rerun it first," she said. "Before anybody else has to."
+
+## Chapter 21: The Counting Test
+
+At the end of September, Tamsin gave the new counters a test.
+
+She did not tell them it was a test. She set out six standard combs on the stump, one for each of them, each partly filled with honey, and asked them to measure the honey and fill in a page.
+
+What she did not tell them was that one of the combs had been patched.
+
+Marjoram had done it, with great reluctance and a lot of muttering about the dignity of the craft. She had added a thin rim of new wax to the cells on one comb, exactly the way Stoneleigh had done all those summers ago, so that the cells looked a little bigger and the honey in them looked like more.
+
+The counters went to work. Dace measured carefully. Pim measured twice. Hedge Four got distracted by a ladybird, came back, and measured again. Tansy and Wick compared notes.
+
+Juniper got the patched comb.
+
+She weighed the honey. She counted the cells. She wrote down a number. Then she stopped, and looked at the comb for a long time, and put her antennae right up against the edge of one cell.
+
+"This wax is two colors," she said.
+
+Everyone turned to look.
+
+"It's darker in the middle and lighter at the rim," Juniper said. "And the rim's softer. It's newer." She looked up at Tamsin. "Someone's patched it."
+
+Tamsin did not say anything.
+
+"So my number's wrong," said Juniper. "It's too big. I can't use it." She hesitated. "Can I rerun it on a different comb?"
+
+"What would you write on the page?" Tamsin asked.
+
+Juniper thought. Then she crossed out her number, very neatly, with one line so you could still read it, and wrote underneath: "Comb patched at rims. Measurement does not count. Asked to rerun." And in the Anything odd line, she wrote: "Marjoram looks guilty."
+
+Marjoram, who had been hovering nearby, went bright orange in the antennae.
+
+"It was a test," Tamsin said, finally. "You all did well. Juniper, you did very well."
+
+"Did I pass?"
+
+"You crossed out your own number and asked to rerun it," said Tamsin. "That's the whole test. Everything else is just arithmetic."
+
+Pat had been watching from the edge of the stump, its tray very still. Afterwards it rolled over to Juniper and held out a single sample cup. The label said, in very small, very neat scratches: JUNIPER, COUNTER, FIRST PATCH CAUGHT.
+
+"I label important things," said Pat. "So they can be found later."
+
+Juniper held the cup very carefully, as if it were made of glass, which it was not. It was made of a thimble.
+
+## Chapter 22: The Autumn Fair
+
+The Queen's Autumn Fair was the first one ever held in the meadow and not on the mossy stump, because there were too many hives now to fit.
+
+There were the old Cobb Hollow bees and the Stoneleigh bees and the hedge colony and the church tower and the allotment hives. There was Gorse Bank, all the way over the ridge. There were three hives from the next valley, and a fence-post colony, and a hive from a wall near the village that nobody had met before but whose standard comb had a perfect oak leaf on it. Somebody had even come up from the salt marsh by the sea, carried most of the way by a sympathetic hoverfly, and was looking around at all the meadow flowers in astonishment.
+
+Queen Hesper sat on her leaf chair at the edge of a big flat stone. She had grown a little slower and a little larger since last year, and she watched it all with very bright eyes.
+
+"Last year," she said, "we gave out the river meadow on a ledger. This year, I'd like to do something different. I'd like every hive to rerun every other hive."
+
+There was a rustle across the whole meadow.
+
+"Every hive?" said Ottoline.
+
+"Every hive. Each one of you gives a standard comb, filled from your own hive, to another hive's counters. They measure it, using the ledger rules, and write it on your page. Then we see if your number and their number match."
+
+"What if they don't?" asked Saffi nervously.
+
+"Then we find out why," said the Queen. "That's the interesting part."
+
+It took three whole days. The meadow filled with bees carrying combs, bees weighing combs, bees arguing about whether a disc had gone soft in five counts or six. Hollis led one team. Wren led another. The new counters from Tamsin's school spread out across the meadow, each one paired with an older bee from another hive, so no hive ever measured itself.
+
+And Pat ran samples.
+
+It ran them with the labeling machine strapped to the back of its tray, so that every cup that went into the slot came out labeled once, and was checked through the little window, and was then labeled a second time by Pat. It rolled from hive to hive across the meadow, slowly, because the grass was long, but it never stopped. Bees began to line up for it. Some of them had heard about Pat from other valleys and wanted to see the tray.
+
+"Do not touch the tray," Pat told each of them, very politely. "But you may look at it."
+
+On the second evening, the labeling machine jammed again.
+
+Pat stopped in the middle of the meadow. Everyone nearby held their breath.
+
+Pat looked through the little window. It looked at the cup in the slot. It turned the reel back very gently. It pulled out the cup, checked the label, which was half-pressed and crooked, and set it aside on the tray. Then it took a fresh label, wrote the right name and week on it by hand, and stuck it on.
+
+"Jammed," said Pat, to the bees watching. "Caught. Fixed. Writing it down." It added a line to the Anything odd box of that page. "Machine jammed, cup relabeled by hand, Pat."
+
+And then it rolled on.
+
+## Chapter 23: The Numbers Match
+
+On the morning of the fourth day, Queen Hesper read out the results.
+
+She did not read every number. There were far too many. She read how many reruns had matched.
+
+"Matched within a little," she said, "is two hundred and twelve. Did not match, at first, is nine."
+
+The meadow went quiet.
+
+"Of the nine," the Queen went on, peering at a bark slab that Juniper and Pim were holding up for her, "four were cold discs, because the counter set them in a shadow. Two were badgers. One was a cup with the wrong label, which the robot caught before it went on the page. One was an allotment counter who counted a leaning fence post as two. And one," she said, looking up, "was a hive that brought a patched comb."
+
+Nobody moved. Several bees looked at Stoneleigh out of habit. Hollis looked at the ground and then, with great dignity, back up again.
+
+"It was a hive from the next valley," said the Queen. "Their counter caught it herself, the first morning, before anyone else measured it. She crossed out her own number and asked to rerun it on a clean comb." The Queen smiled. "The rerun matched."
+
+Juniper, who had been paired with that hive's counter all week, turned bright orange in the antennae and pretended to be very interested in a blade of grass.
+
+"So," said Queen Hesper. "Two hundred and twenty-one reruns. Every one of them either matched, or we know exactly why it didn't. I think that's the best number this valley has ever made."
+
+Then she did something she had never done at a fair. She did not give out the meadows.
+
+"The ledger will do that," she said. "Next spring, each hive takes the flowers its page says it can reach. The church tower keeps the blue field, and shares a comb on the tower so anyone can check it. Gorse Bank keeps its gorse. The river meadow goes to whoever can reach it in a fair week, written down. And anyone," she added, "who wants to argue about it can rerun it."
+
+There was a long moment of silence.
+
+Then Burdock, of all bees, started to buzz, and so did everyone else, until the whole meadow hummed like an engine.
+
+Councillor Ottoline found Tamsin in the crowd. She had a strange expression, the one she used to wear when she suspected a wasp, except that it was warmer and slightly embarrassed.
+
+"I wanted one big number," she said. "When you started."
+
+"I remember."
+
+"I think I got one." Ottoline nodded toward the bark slab. "Two hundred and twenty-one. That's a big number."
+
+"It's a good one," said Tamsin. "And anybody can check it."
+
+"That," said Ottoline, "is the part I've grown fond of."
+
+## Chapter 24: What the Tray Holds
+
+That winter the cluster in Cobb Hollow was large and warm, and the stores were full, even after a dry year, because the foragers had used the ledger to pick their routes and the nurses had kept their six ripe cells by the brood.
+
+The door still had the oak leaf on it where the seven used to be, and ASK TO RERUN underneath. Somebody, probably Juniper, had added a second line in very small scratches: AND WRITE DOWN THE BADGERS.
+
+Tamsin did not go to the stump much anymore. Juniper ran the counting school now, with Pim and Wick and Tansy and Dace teaching the newer bees. Hedge Four had become very good at it, once she learned to count the ladybirds separately. The ledger had grown so long that it now lived under its own small roof of bark that Marjoram's builders had put up, oak leaf above the door, and hives from three valleys sent their pages to it every week. Every page had a forage line at the top, and a weather box, and a line for drones and a line for workers, and every week of every run, good and bad.
+
+The bee from the salt marsh had written to say that the marsh hives had started their own ledger, using the same rules, and could they send a page now and then so the two could be compared. Tamsin had written back that they could, as long as they wrote down the tide.
+
+On the shortest day of the year, Tamsin sat on the landing board in a patch of thin winter sun. It was too cold to fly. It was almost too cold to sit. But the sun was nice on her wings, and she was old enough now that she liked to sit and watch.
+
+Pat rolled up the sheep path, very slowly, because the ground was frozen and its wheels did not like it. It had a scarf. Juniper had knitted it out of spider silk and a bit of unraveled sock, and Pat had labeled it.
+
+The label said: SCARF, PAT'S. KNITTED BY JUNIPER. DO NOT USE TO WIPE TRAY.
+
+"Hello, Pat."
+
+"Hello, Tamsin." Pat stopped beside the landing board. Its tray was very shiny. There was only one cup on it today. "I have brought you something."
+
+Tamsin looked. The cup had two labels. The first one said, in the labeling machine's slightly crooked letters: COBB HOLLOW, LEDGER, YEAR TWO. The second one said, in Pat's own neat scratches underneath: ALL WEEKS INCLUDED. CHECKED.
+
+Inside the cup was a single drop of honey from the very last comb of the season, still warm from the cluster.
+
+"Is this for me?"
+
+"It is a sample," said Pat. "From the whole hive. It is the honey that everyone made, together, on a page that anybody can check." The antennae bobbed. "I thought you should have it. I have labeled it so you will know what it is, later, if you forget."
+
+"I won't forget," said Tamsin.
+
+"I label things anyway," said Pat. "It is what I do."
+
+Tamsin dipped her tongue into the cup. It tasted like clover, and lime, and a bit of hawthorn, and something she couldn't name that might have been a far-off blue field, carried back across the river by a bee who wanted it to be checked.
+
+It was very good honey. It was not the most honey any hive had ever made. It was not a seven or a nine or a twelve or a fourteen. But it was exactly as much as the page said it was, and anybody could go and measure it again.
+
+"Pat," she said.
+
+"Yes?"
+
+"That's a very good tray."
+
+Pat made the kettle noise, softly, in the cold. Then it rolled up beside her on the landing board, tucked its scarf in, and the two of them sat together in the winter sun. Behind them, inside the old oak, the whole hive hummed, warm and busy and counted, every bee in the ledger.
